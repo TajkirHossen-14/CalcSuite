@@ -39,11 +39,11 @@ export default {
     <code class="formula">integer  = min + floor(random() × (max − min + 1))
 decimal  = min + random() × (max − min)</code>
     <p>The <code>+ 1</code> matters: without it the maximum could never be drawn, because
-    <code>Math.random()</code> returns values in [0, 1) — one is excluded.</p>
+    <code>Math.random()</code> returns values in [0, 1) – one is excluded.</p>
     <h4>Math.random vs crypto</h4>
     <p><code>Math.random()</code> is a fast pseudo-random generator: statistically fine for games and
     sampling, but predictable in principle. Tick "cryptographic quality" and the tool switches to
-    <code>crypto.getRandomValues()</code>, which draws from the operating system's entropy pool —
+    <code>crypto.getRandomValues()</code>, which draws from the operating system's entropy pool –
     the right choice for passwords, tokens and draws that matter.</p>
     <h4>No repeats</h4>
     <p>Unique mode builds the full range of candidates and runs a Fisher–Yates shuffle, then takes
