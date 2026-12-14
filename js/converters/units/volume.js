@@ -35,7 +35,7 @@ export default unitTool({
   how: `${factorHow('volume', 'litres', [
     '1 litre = 1,000 cm³ = 1 dm³ exactly',
     '1 US gallon = 231 in³ = 3.785411784 L',
-    '1 imperial gallon = 4.54609 L — about 20% larger than the US gallon',
+    '1 imperial gallon = 4.54609 L – about 20% larger than the US gallon',
     '1 US cup (legal) = 240 ml; the customary cup is 236.588 ml',
     '1 oil barrel = 42 US gallons = 158.987 L'
   ])}
