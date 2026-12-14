@@ -1,11 +1,11 @@
 /**
- * sw.js – cache-first service worker so CalcSuite is installable and works offline.
+ * sw.js — cache-first service worker so CalcSuite is installable and works offline.
  * Tool modules are cached lazily the first time each route is visited.
  */
 // Bump this whenever a shell file changes. The activate handler deletes every
 // cache that is not the current name, which is what forces an already-installed
 // copy to pick up a new logo or stylesheet instead of serving the old one.
-const CACHE = 'calcsuite-v4';
+const CACHE = 'calcsuite-v5';
 const SHELL = [
   './',
   './index.html',
@@ -45,7 +45,7 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
 
-  // Never cache exchange-rate responses – the app caches those in localStorage itself.
+  // Never cache exchange-rate responses — the app caches those in localStorage itself.
   if (url.hostname.includes('exchangerate') || url.hostname.includes('frankfurter')) {
     event.respondWith(fetch(request).catch(() => new Response('{}', { headers: { 'Content-Type': 'application/json' } })));
     return;
