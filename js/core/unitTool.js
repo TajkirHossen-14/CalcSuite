@@ -53,7 +53,7 @@ export function unitTool({
       ${note ? `<p class="field-hint mt-3">${note}</p>` : ''}
       ${showAll ? `
       <div class="all-units">
-        <p class="panel-title" style="margin:1.25rem 0 .6rem">All units <span class="text-faint" style="text-transform:none;letter-spacing:0">— click any row to make it the target</span></p>
+        <p class="panel-title" style="margin:1.25rem 0 .6rem">All units <span class="text-faint" style="text-transform:none;letter-spacing:0">– click any row to make it the target</span></p>
         <div class="unit-list" id="unit-list"></div>
       </div>` : ''}
     `,
@@ -151,7 +151,7 @@ export function factorHow(categoryName, baseName, examples = []) {
     no matter which of the ${'{'}n{'}'} directions you pick:</p>
     <code class="formula">value_in_base = input × factor(from)
 result       = value_in_base ÷ factor(to)</code>
-    <p>That is why CalcSuite needs <em>one</em> ${categoryName} page instead of one page per pair —
+    <p>That is why CalcSuite needs <em>one</em> ${categoryName} page instead of one page per pair –
     the dropdowns simply choose which two factors get plugged into the same formula.
     Results are rounded to 10 significant digits and shown in scientific notation when
     they get extreme.</p>
