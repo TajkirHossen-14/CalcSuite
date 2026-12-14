@@ -23,7 +23,7 @@ increase / decrease→  base × (1 ± rate/100)</code>
       <li><strong>Increases and decreases don't cancel.</strong> +10% then −10% lands at 99% of the
       original, because the second percentage is taken from a larger base.</li>
     </ul>
-    <p>Everything recalculates on the <code>input</code> event, so results appear as you type —
+    <p>Everything recalculates on the <code>input</code> event, so results appear as you type –
     there is deliberately no “Calculate” button.</p>`,
 
   body: () => `
