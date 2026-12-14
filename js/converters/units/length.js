@@ -34,14 +34,14 @@ export default unitTool({
     { label: 'mi → km', from: 'mi', to: 'km', value: 26.2 }
   ],
   how: `${factorHow('length', 'metres', [
-    '1 inch = 0.0254 m — exact, by international agreement since 1959',
+    '1 inch = 0.0254 m – exact, by international agreement since 1959',
     '1 foot = 12 in = 0.3048 m; 1 yard = 3 ft = 0.9144 m',
     '1 mile = 1,760 yd = 1,609.344 m',
-    '1 nautical mile = 1,852 m — one minute of latitude',
+    '1 nautical mile = 1,852 m – one minute of latitude',
     '1 light year = 9.4607304725808 × 10¹⁵ m'
   ])}
   <h4>Why one page instead of thirty</h4>
   <p>With 15 units there are 210 ordered pairs. Reference sites publish a page for each of them;
   CalcSuite stores 15 numbers and lets the two dropdowns pick which pair to use. Type in either
-  box — conversion runs in both directions from whichever field you last touched.</p>`
+  box – conversion runs in both directions from whichever field you last touched.</p>`
 });
