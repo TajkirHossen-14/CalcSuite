@@ -53,11 +53,18 @@
 
 /* Light theme keeps result panels tinted rather than glowing */
 :root[data-theme='light'] .result-panel {
-  background: linear-gradient(135deg, rgba(91, 70, 229, .07), rgba(10, 168, 140, .07));
+  background: rgba(47, 95, 196, .05);
 }
 :root[data-theme='dark'] .result-panel {
-  background: linear-gradient(135deg, rgba(124, 108, 255, .16), rgba(46, 230, 197, .1));
+  background: rgba(37, 99, 235, .14);
 }
+
+/* Light theme keeps the hero calm: fainter colour field, softer edges */
+:root[data-theme='light'] .hero-blob { opacity: .3; }
+:root[data-theme='light'] .hero-halo { opacity: .35; background: rgba(47, 95, 196, .14); }
+:root[data-theme='light'] .hero-grid { opacity: .35; }
+:root[data-theme='light'] .orbit-a { border-color: rgba(47, 95, 196, .22); }
+:root[data-theme='light'] .orbit-b { border-color: rgba(47, 95, 196, .1); }
 
 /* Selection colours */
 ::selection { background: var(--primary); color: var(--on-primary); }
