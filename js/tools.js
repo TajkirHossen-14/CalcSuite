@@ -23,7 +23,7 @@ export const CATEGORIES = [
       { id: 'fraction', name: 'Fraction Calculator', icon: 'fa-solid fa-divide', desc: 'Add, subtract, multiply, divide and simplify fractions.', keywords: 'fractions numerator denominator simplify mixed', load: () => import('./calculators/math/fraction.js') },
       { id: 'ratio', name: 'Ratio Calculator', icon: 'fa-solid fa-scale-balanced', desc: 'Simplify ratios, solve proportions and scale to a value.', keywords: 'proportion simplify scale aspect', load: () => import('./calculators/math/ratio.js') },
       { id: 'lcm-gcf', name: 'LCM & GCF Calculator', icon: 'fa-solid fa-network-wired', desc: 'Least common multiple and greatest common factor, Euclid-style.', keywords: 'lcm gcd gcf hcf multiple factor euclidean', load: () => import('./calculators/math/lcmGcf.js') },
-      { id: 'quadratic', name: 'Quadratic Solver', icon: 'fa-solid fa-superscript', desc: 'Roots, discriminant, vertex — including complex roots.', keywords: 'equation roots discriminant parabola vertex ax2', load: () => import('./calculators/math/quadratic.js') },
+      { id: 'quadratic', name: 'Quadratic Solver', icon: 'fa-solid fa-superscript', desc: 'Roots, discriminant, vertex – including complex roots.', keywords: 'equation roots discriminant parabola vertex ax2', load: () => import('./calculators/math/quadratic.js') },
       { id: 'base-calculator', name: 'Base Calculator', icon: 'fa-solid fa-1', desc: 'Arithmetic directly in binary, octal, decimal or hex.', keywords: 'binary hex octal radix arithmetic bitwise', load: () => import('./calculators/math/baseCalculator.js') },
       { id: 'random-number', name: 'Random Number Generator', icon: 'fa-solid fa-dice', desc: 'Integers or decimals, ranges, batches and no-repeat mode.', keywords: 'rng dice lottery pick random shuffle', load: () => import('./calculators/math/randomNumber.js') }
     ]
@@ -37,9 +37,9 @@ export const CATEGORIES = [
     tools: [
       { id: 'interest', name: 'Interest Calculator', icon: 'fa-solid fa-chart-line', desc: 'Simple vs compound interest with any compounding frequency.', keywords: 'simple compound apy savings growth', load: () => import('./calculators/financial/interest.js') },
       { id: 'loan-emi', name: 'Loan / EMI Calculator', icon: 'fa-solid fa-building-columns', desc: 'Monthly payment, total interest and a full amortization table.', keywords: 'mortgage emi amortization repayment installment', load: () => import('./calculators/financial/loan.js') },
-      { id: 'discount', name: 'Discount Calculator', icon: 'fa-solid fa-tags', desc: 'Sale price from a discount — or the discount from a sale price.', keywords: 'sale off price saving coupon', load: () => import('./calculators/financial/discount.js') },
+      { id: 'discount', name: 'Discount Calculator', icon: 'fa-solid fa-tags', desc: 'Sale price from a discount – or the discount from a sale price.', keywords: 'sale off price saving coupon', load: () => import('./calculators/financial/discount.js') },
       { id: 'vat-tax', name: 'VAT / Sales Tax', icon: 'fa-solid fa-receipt', desc: 'Add tax to a net price or strip tax out of a gross price.', keywords: 'vat gst sales tax net gross', load: () => import('./calculators/financial/vat.js') },
-      { id: 'profit-margin', name: 'Profit Margin Calculator', icon: 'fa-solid fa-arrow-trend-up', desc: 'Cost, revenue, profit, margin and markup — solve for any.', keywords: 'markup margin profit revenue cost gross', load: () => import('./calculators/financial/profitMargin.js') }
+      { id: 'profit-margin', name: 'Profit Margin Calculator', icon: 'fa-solid fa-arrow-trend-up', desc: 'Cost, revenue, profit, margin and markup – solve for any.', keywords: 'markup margin profit revenue cost gross', load: () => import('./calculators/financial/profitMargin.js') }
     ]
   },
   {
@@ -61,7 +61,7 @@ export const CATEGORIES = [
     icon: 'fa-regular fa-clock',
     blurb: 'Ages, spans, countdowns and durations.',
     tools: [
-      { id: 'age', name: 'Age Calculator', icon: 'fa-solid fa-cake-candles', desc: 'Exact age in years, months and days — leap-year safe.', keywords: 'birthday dob how old years months', load: () => import('./calculators/datetime/age.js') },
+      { id: 'age', name: 'Age Calculator', icon: 'fa-solid fa-cake-candles', desc: 'Exact age in years, months and days – leap-year safe.', keywords: 'birthday dob how old years months', load: () => import('./calculators/datetime/age.js') },
       { id: 'date-difference', name: 'Date Difference', icon: 'fa-regular fa-calendar', desc: 'Days, weeks, months and business days between two dates.', keywords: 'between dates days apart workdays span', load: () => import('./calculators/datetime/dateDifference.js') },
       { id: 'countdown', name: 'Countdown Timer', icon: 'fa-solid fa-hourglass-half', desc: 'Live ticking countdown to any birthday, launch or deadline.', keywords: 'timer event deadline new year birthday live', load: () => import('./calculators/datetime/countdown.js') },
       { id: 'time-duration', name: 'Time Duration', icon: 'fa-solid fa-stopwatch', desc: 'Add or subtract hh:mm:ss durations and time-of-day spans.', keywords: 'hours minutes seconds add subtract timesheet', load: () => import('./calculators/datetime/timeDuration.js') }
@@ -86,7 +86,7 @@ export const CATEGORIES = [
     icon: 'fa-solid fa-bolt',
     blurb: 'Ohm’s law, power triangle and electrical work.',
     tools: [
-      { id: 'ohms-law', name: "Ohm's Law Calculator", icon: 'fa-solid fa-plug-circle-bolt', desc: 'Give any two of V, I, R — get the third instantly.', keywords: 'voltage current resistance v=ir circuit', load: () => import('./calculators/electrical/ohmsLaw.js') },
+      { id: 'ohms-law', name: "Ohm's Law Calculator", icon: 'fa-solid fa-plug-circle-bolt', desc: 'Give any two of V, I, R – get the third instantly.', keywords: 'voltage current resistance v=ir circuit', load: () => import('./calculators/electrical/ohmsLaw.js') },
       { id: 'watt-volt-amp-ohm', name: 'Watt–Volt–Amp–Ohm', icon: 'fa-solid fa-diagram-project', desc: 'The full power wheel: any two knowns solve the other two.', keywords: 'power wheel watts amps volts ohms triangle', load: () => import('./calculators/electrical/wattVoltAmpOhm.js') },
       { id: 'power-calculator', name: 'Power & Energy Cost', icon: 'fa-solid fa-battery-three-quarters', desc: 'P=VI, P=I²R, P=V²/R plus running-cost estimates.', keywords: 'watts kwh electricity bill consumption cost', load: () => import('./calculators/electrical/power.js') }
     ]
@@ -109,7 +109,7 @@ export const CATEGORIES = [
     group: 'converters',
     name: 'Everyday Units',
     icon: 'fa-solid fa-ruler-combined',
-    blurb: 'One page per quantity — every direction handled.',
+    blurb: 'One page per quantity – every direction handled.',
     tools: [
       { id: 'length', name: 'Length Converter', icon: 'fa-solid fa-ruler-horizontal', desc: 'mm, cm, m, km, inch, foot, yard, mile, nautical mile.', keywords: 'distance metre feet inches miles cm km', load: () => import('./converters/units/length.js') },
       { id: 'weight', name: 'Weight & Mass', icon: 'fa-solid fa-weight-hanging', desc: 'mg, g, kg, tonne, ounce, pound, stone, US ton.', keywords: 'mass kilogram pound ounce stone gram tonne', load: () => import('./converters/units/weight.js') },
@@ -134,7 +134,7 @@ export const CATEGORIES = [
       { id: 'fraction-decimal', name: 'Fraction ⟷ Decimal ⟷ %', icon: 'fa-solid fa-percent', desc: 'Any of the three updates the other two, live.', keywords: 'fraction decimal percentage repeating convert', load: () => import('./converters/numberSystem/fractionDecimal.js') },
       { id: 'scientific-notation', name: 'Scientific Notation', icon: 'fa-solid fa-atom', desc: 'Standard form, E-notation, engineering notation and back.', keywords: 'exponential e notation engineering mantissa', load: () => import('./converters/numberSystem/scientificNotation.js') },
       { id: 'morse', name: 'Text ⟷ Morse Code', icon: 'fa-solid fa-tower-cell', desc: 'Encode text to Morse and decode it back, with audio playback.', keywords: 'morse code dots dashes telegraph sos beep signal', load: () => import('./converters/numberSystem/morse.js') },
-      { id: 'cipher', name: 'Text ⟷ Cipher', icon: 'fa-solid fa-user-secret', desc: 'Caesar, ROT13, Atbash, Vigenère and A1Z26 — encode, decode or crack.', keywords: 'cipher caesar rot13 atbash vigenere a1z26 encrypt decrypt secret code crack', load: () => import('./converters/numberSystem/cipher.js') }
+      { id: 'cipher', name: 'Text ⟷ Cipher', icon: 'fa-solid fa-user-secret', desc: 'Caesar, ROT13, Atbash, Vigenère and A1Z26 – encode, decode or crack.', keywords: 'cipher caesar rot13 atbash vigenere a1z26 encrypt decrypt secret code crack', load: () => import('./converters/numberSystem/cipher.js') }
     ]
   },
   {
@@ -155,7 +155,7 @@ export const CATEGORIES = [
     blurb: 'Electrical magnitudes across every scale.',
     tools: [
       { id: 'power', name: 'Power Converter', icon: 'fa-solid fa-plug', desc: 'W, kW, MW, hp, BTU/h, dBm, kcal/h.', keywords: 'watt kilowatt horsepower btu dbm', load: () => import('./converters/electrical/power.js') },
-      { id: 'voltage', name: 'Voltage Converter', icon: 'fa-solid fa-bolt-lightning', desc: 'µV, mV, V, kV, MV — SI prefixes in one place.', keywords: 'volt millivolt kilovolt potential', load: () => import('./converters/electrical/voltage.js') },
+      { id: 'voltage', name: 'Voltage Converter', icon: 'fa-solid fa-bolt-lightning', desc: 'µV, mV, V, kV, MV – SI prefixes in one place.', keywords: 'volt millivolt kilovolt potential', load: () => import('./converters/electrical/voltage.js') },
       { id: 'frequency', name: 'Frequency Converter', icon: 'fa-solid fa-tower-broadcast', desc: 'Hz, kHz, MHz, GHz, THz, RPM and period.', keywords: 'hertz megahertz gigahertz rpm period', load: () => import('./converters/electrical/frequency.js') },
       { id: 'energy', name: 'Energy Converter', icon: 'fa-solid fa-fire-flame-curved', desc: 'J, kJ, cal, kcal, Wh, kWh, BTU, eV.', keywords: 'joule calorie kilowatt hour btu electronvolt', load: () => import('./converters/electrical/energy.js') }
     ]
