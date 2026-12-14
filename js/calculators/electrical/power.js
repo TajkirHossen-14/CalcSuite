@@ -24,7 +24,7 @@ export default {
     joule per second.</p>
     <code class="formula">P = V × I = I² × R = V² ÷ R</code>
     <p>Energy is power multiplied by time. Utilities bill in kilowatt-hours, which is simply
-    1 000 watts sustained for one hour — 3.6 million joules:</p>
+    1 000 watts sustained for one hour – 3.6 million joules:</p>
     <code class="formula">kWh = watts × hours ÷ 1000
 cost = kWh × price per kWh</code>
     <h4>Why the kettle is cheap and the heater is not</h4>
@@ -113,8 +113,8 @@ cost = kWh × price per kWh</code>
         ['Cost per week', fmtFixed(costDay * 7, 2)],
         ['Cost per month', fmtFixed(costDay * 30.44, 2)],
         ['Cost per year', fmtFixed(costDay * 365, 2)],
-        ['Current drawn', Number.isFinite(amps) ? `${toSignificant(amps, 4)} A` : '—'],
-        ['Equivalent resistance', Number.isFinite(ohms) ? `${toSignificant(ohms, 4)} Ω` : '—'],
+        ['Current drawn', Number.isFinite(amps) ? `${toSignificant(amps, 4)} A` : '–'],
+        ['Equivalent resistance', Number.isFinite(ohms) ? `${toSignificant(ohms, 4)} Ω` : '–'],
         ['Energy per year (MJ)', fmtFixed(kwhDay * 365 * 3.6, 1)],
         ['CO₂ per year (kg)*', fmtFixed(kwhDay * 365 * 0.233, 1)]
       ].map(([l, v]) => `<div class="stat"><div class="stat-label">${l}</div><div class="stat-value">${v}</div></div>`).join('');
