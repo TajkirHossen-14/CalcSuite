@@ -16,14 +16,14 @@ margin → markup :  m / (100 − m) × 100
 markup → margin :  k / (100 + k) × 100</code>
     <h4>Three ways in</h4>
     <ul>
-      <li><strong>From cost + revenue</strong> — you know both prices and want the percentages.</li>
-      <li><strong>From cost + margin</strong> — you know what you paid and the margin you need; the
+      <li><strong>From cost + revenue</strong> – you know both prices and want the percentages.</li>
+      <li><strong>From cost + margin</strong> – you know what you paid and the margin you need; the
       tool solves <code>revenue = cost / (1 − margin/100)</code>.</li>
-      <li><strong>From cost + markup</strong> — straightforward: <code>revenue = cost × (1 + markup/100)</code>.</li>
+      <li><strong>From cost + markup</strong> – straightforward: <code>revenue = cost × (1 + markup/100)</code>.</li>
     </ul>
     <h4>The 100% margin trap</h4>
     <p>A 100% margin is impossible unless the item is free: it would require revenue to be entirely
-    profit. Margins therefore stay below 100 while markups can be any size at all — a 400% markup is
+    profit. Margins therefore stay below 100 while markups can be any size at all – a 400% markup is
     perfectly ordinary in hospitality.</p>`,
 
   body: () => `
@@ -84,8 +84,8 @@ markup → margin :  k / (100 + k) × 100</code>
         ['Markup', Number.isFinite(markup) ? `${fmt(markup, 3)}%` : '∞'],
         ['Cost as % of price', `${fmt((cost / revenue) * 100, 3)}%`],
         ['Break-even price', fmtFixed(cost, 2)],
-        ['Profit on all units', units ? fmtFixed(profit * units, 2) : '—'],
-        ['Revenue on all units', units ? fmtFixed(revenue * units, 2) : '—'],
+        ['Profit on all units', units ? fmtFixed(profit * units, 2) : '–'],
+        ['Revenue on all units', units ? fmtFixed(revenue * units, 2) : '–'],
         ['Price to double margin', margin < 50 ? fmtFixed(cost / (1 - (margin * 2) / 100), 2) : 'n/a']
       ].map(([l, v]) => `<div class="stat"><div class="stat-label">${l}</div><div class="stat-value">${v}</div></div>`).join('');
     };
