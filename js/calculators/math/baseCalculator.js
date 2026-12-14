@@ -8,7 +8,7 @@ const BASES = [[2, 'Binary'], [8, 'Octal'], [10, 'Decimal'], [16, 'Hexadecimal']
 export default {
   resultLabel: 'Result',
   how: `
-    <p>Arithmetic doesn't care what base you write numbers in — 0xFF + 0x01 and 255 + 1 are the same
+    <p>Arithmetic doesn't care what base you write numbers in – 0xFF + 0x01 and 255 + 1 are the same
     sum. So this calculator parses both operands into ordinary integers, does the maths, and formats
     the answer back into the base you chose.</p>
     <code class="formula">value  = BigInt parse of the string in the input base
@@ -18,7 +18,7 @@ output = result.toString(outputBase)</code>
     <p>Everything runs on <code>BigInt</code>, so results stay exact far beyond
     <code>Number.MAX_SAFE_INTEGER</code> (2⁵³). A 64-bit hex multiplication gives every digit
     correctly instead of silently rounding. Division is integer division, with the remainder shown
-    separately — that's the behaviour you want when working with bases and bit patterns.</p>
+    separately – that's the behaviour you want when working with bases and bit patterns.</p>
     <h4>Bitwise operations</h4>
     <p>AND, OR, XOR and the shift operators work on the binary representation regardless of the
     display base, which makes this a quick scratchpad for masks and flags: <code>0xF0 AND 0x3C</code>
@@ -124,8 +124,8 @@ output = result.toString(outputBase)</code>
         ['Hexadecimal', result.toString(16).toUpperCase()],
         ['A in decimal', a.toString(10)],
         ['B in decimal', b.toString(10)],
-        ['Bit length', result < 0n ? '—' : result.toString(2).replace(/^0$/, '').length],
-        ['Remainder', remainder === null ? '—' : remainder.toString(10)]
+        ['Bit length', result < 0n ? '–' : result.toString(2).replace(/^0$/, '').length],
+        ['Remainder', remainder === null ? '–' : remainder.toString(10)]
       ].map(([l, v]) => `<div class="stat"><div class="stat-label">${l}</div><div class="stat-value" style="word-break:break-all">${v}</div></div>`).join('');
     };
 
