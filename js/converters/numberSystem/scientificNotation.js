@@ -4,7 +4,7 @@ import { fmt } from '../../utils/format.js';
 
 const SI_PREFIXES = {
   '-24': 'yocto (y)', '-21': 'zepto (z)', '-18': 'atto (a)', '-15': 'femto (f)', '-12': 'pico (p)',
-  '-9': 'nano (n)', '-6': 'micro (µ)', '-3': 'milli (m)', 0: '—', 3: 'kilo (k)', 6: 'mega (M)',
+  '-9': 'nano (n)', '-6': 'micro (µ)', '-3': 'milli (m)', 0: '–', 3: 'kilo (k)', 6: 'mega (M)',
   9: 'giga (G)', 12: 'tera (T)', 15: 'peta (P)', 18: 'exa (E)', 21: 'zetta (Z)', 24: 'yotta (Y)'
 };
 
@@ -26,7 +26,7 @@ export default {
 E-notation: 1.234e6, the form JavaScript itself prints</code>
     <h4>Engineering notation</h4>
     <p>Engineering notation is the same idea with the exponent forced to a multiple of three, so it
-    lines up with SI prefixes: 47,000 Ω is 47 × 10³ Ω — 47 kΩ. The panel shows the matching prefix
+    lines up with SI prefixes: 47,000 Ω is 47 × 10³ Ω – 47 kΩ. The panel shows the matching prefix
     whenever one exists.</p>
     <h4>Significant figures</h4>
     <p>The mantissa is rounded with <code>toPrecision()</code>, so choosing 3 significant digits
@@ -62,10 +62,10 @@ E-notation: 1.234e6, the form JavaScript itself prints</code>
     </div>
     <p class="field-error" id="sci-error"></p>
     <div class="stat-grid mt-4">
-      <div class="stat"><div class="stat-label">Engineering</div><div class="stat-value" id="eng">—</div></div>
-      <div class="stat"><div class="stat-label">SI prefix</div><div class="stat-value" id="prefix">—</div></div>
-      <div class="stat"><div class="stat-label">Order of magnitude</div><div class="stat-value" id="order">—</div></div>
-      <div class="stat"><div class="stat-label">Expanded</div><div class="stat-value" id="expanded" style="font-size:var(--fs-sm)">—</div></div>
+      <div class="stat"><div class="stat-label">Engineering</div><div class="stat-value" id="eng">–</div></div>
+      <div class="stat"><div class="stat-label">SI prefix</div><div class="stat-value" id="prefix">–</div></div>
+      <div class="stat"><div class="stat-label">Order of magnitude</div><div class="stat-value" id="order">–</div></div>
+      <div class="stat"><div class="stat-label">Expanded</div><div class="stat-value" id="expanded" style="font-size:var(--fs-sm)">–</div></div>
     </div>`,
 
   init(root, ctx) {
@@ -90,8 +90,8 @@ E-notation: 1.234e6, the form JavaScript itself prints</code>
 
       el('eng').textContent = engineering(value, digits);
       const engExp = value === 0 ? 0 : Math.floor(Math.log10(Math.abs(value)) / 3) * 3;
-      el('prefix').textContent = SI_PREFIXES[String(engExp)] || '—';
-      el('order').textContent = value === 0 ? '—' : `10^${Math.floor(Math.log10(Math.abs(value)))}`;
+      el('prefix').textContent = SI_PREFIXES[String(engExp)] || '–';
+      el('order').textContent = value === 0 ? '–' : `10^${Math.floor(Math.log10(Math.abs(value)))}`;
       el('expanded').textContent = Math.abs(exponent) <= 20 ? Number(value.toPrecision(15)).toLocaleString(undefined, { maximumFractionDigits: 20 }) : exponential;
 
       err.textContent = '';
