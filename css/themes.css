@@ -5,6 +5,7 @@
 
 #theme-toggle .icon-sun,
 #theme-toggle .icon-moon {
+  width: 18px; height: 18px; display: block;
   position: absolute;
   transition: transform var(--t-slow), opacity var(--t-mid);
 }
