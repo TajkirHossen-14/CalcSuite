@@ -15,7 +15,7 @@ const SCALES = {
 
 /** Format a value with an automatic engineering prefix. */
 export function engineering(value, unit) {
-  if (!Number.isFinite(value)) return '—';
+  if (!Number.isFinite(value)) return '–';
   const abs = Math.abs(value);
   const steps = [[1e9, 'G'], [1e6, 'M'], [1e3, 'k'], [1, ''], [1e-3, 'm'], [1e-6, 'µ'], [1e-9, 'n']];
   const [div, prefix] = steps.find(([d]) => abs >= d) || [1e-9, 'n'];
@@ -46,13 +46,13 @@ export default {
     <p>That is the number that matters when choosing a resistor: a 220 Ω resistor across 12 V burns
     0.65 W and will cook a quarter-watt part.</p>
     <h4>Where it stops working</h4>
-    <p>Ohm's law describes <em>ohmic</em> components — resistors, wire, heating elements — under
+    <p>Ohm's law describes <em>ohmic</em> components – resistors, wire, heating elements – under
     steady conditions. Diodes, LEDs and transistors are non-linear and do not obey it. In AC
     circuits, resistance generalises to impedance, and the reactive part of that impedance is not
     captured here.</p>`,
 
   body: () => `
-    <p class="field-hint mb-3">Fill in any two boxes — leave the one you want to find blank.</p>
+    <p class="field-hint mb-3">Fill in any two boxes – leave the one you want to find blank.</p>
     <div class="grid grid-3">
       <div class="field">
         <label for="v">Voltage (V)</label>
@@ -130,7 +130,7 @@ export default {
         ['Resistance', engineering(R, 'Ω')],
         ['Power', engineering(P, 'W')],
         ['P = I²R', engineering(I * I * R, 'W')],
-        ['P = V²/R', R ? engineering((V * V) / R, 'W') : '—'],
+        ['P = V²/R', R ? engineering((V * V) / R, 'W') : '–'],
         ['Energy in 1 hour', `${fmt(P / 1000, 4)} kWh`],
         ['Suggested resistor rating', `${toSignificant(Math.max(0.125, P * 2), 3)} W or higher`]
       ].map(([l, v]) => `<div class="stat"><div class="stat-label">${l}</div><div class="stat-value">${v}</div></div>`).join('');
