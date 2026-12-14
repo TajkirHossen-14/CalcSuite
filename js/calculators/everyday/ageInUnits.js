@@ -30,7 +30,7 @@ export default {
 hours   = ms ÷ 3 600 000
 minutes = ms ÷ 60 000</code>
     <h4>Why months and years are different</h4>
-    <p>Days, hours and minutes are fixed-length, so a division is exact. Months and years are not —
+    <p>Days, hours and minutes are fixed-length, so a division is exact. Months and years are not –
     they vary between 28 and 31 days, and between 365 and 366. Those two rows therefore come from
     proper calendar arithmetic (subtract the fields, borrow the real month length) rather than from
     dividing by an average, which is why they will not exactly match "days ÷ 30.44".</p>
@@ -38,7 +38,7 @@ minutes = ms ÷ 60 000</code>
     <p>Heartbeats, breaths and blinks are honest order-of-magnitude estimates, not measurements:
     they assume 75 beats and 15 breaths per minute around the clock, and 15 blinks a minute during
     sixteen waking hours. Real rates vary with age, fitness and activity, so treat these as a sense
-    of scale — the interesting part is the exponent, not the digits.</p>
+    of scale – the interesting part is the exponent, not the digits.</p>
     <h4>The ticking counter</h4>
     <p>The seconds figure updates once a second using an interval that the router clears the moment
     you leave the page, so nothing keeps running in the background.</p>`,
@@ -86,7 +86,7 @@ minutes = ms ÷ 60 000</code>
       );
 
       ctx.setResult(fmt(wholeDays),
-        `${years} years, ${months} months and ${remDays} days — that is <span class="mono">${fmt(Math.floor(ms / SECOND))}</span> seconds`,
+        `${years} years, ${months} months and ${remDays} days – that is <span class="mono">${fmt(Math.floor(ms / SECOND))}</span> seconds`,
         { copy: String(wholeDays), record: false });
 
       const tile = ([l, v]) => `<div class="stat"><div class="stat-label">${l}</div><div class="stat-value">${v}</div></div>`;
