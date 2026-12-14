@@ -51,7 +51,7 @@ export default {
 11₁₀  → 11 ÷ 16 = 0 remainder B  →  B₁₆</code>
     <h4>Big numbers stay exact</h4>
     <p>Integers are parsed with <code>BigInt</code>, so a 200-bit binary string converts to hex
-    without losing a single digit — <code>parseInt</code> would silently round anything past 2⁵³.
+    without losing a single digit – <code>parseInt</code> would silently round anything past 2⁵³.
     Fractional parts fall back to floating point and are truncated to 12 digits, because most
     fractions are non-terminating in another base (0.1₁₀ = 0.0001100110011…₂).</p>
     <h4>Validation</h4>
@@ -85,9 +85,9 @@ export default {
       <div class="field">
         <label>Bit information</label>
         <div class="stat-grid">
-          <div class="stat"><div class="stat-label">Bits needed</div><div class="stat-value" id="bit-count">—</div></div>
-          <div class="stat"><div class="stat-label">Bytes</div><div class="stat-value" id="byte-count">—</div></div>
-          <div class="stat"><div class="stat-label">Fits in</div><div class="stat-value" id="fits-in">—</div></div>
+          <div class="stat"><div class="stat-label">Bits needed</div><div class="stat-value" id="bit-count">–</div></div>
+          <div class="stat"><div class="stat-label">Bytes</div><div class="stat-value" id="byte-count">–</div></div>
+          <div class="stat"><div class="stat-label">Fits in</div><div class="stat-value" id="fits-in">–</div></div>
         </div>
       </div>
     </div>
@@ -108,9 +108,9 @@ export default {
       const decimal = value === '' ? '' : convertBase(value, base, 10);
       const asNumber = decimal === '' ? NaN : Number(decimal);
       const bits = decimal === '' ? 0 : BigInt(decimal.split('.')[0].replace('-', '') || '0').toString(2).replace(/^0$/, '').length;
-      qs('#bit-count', root).textContent = bits || '—';
-      qs('#byte-count', root).textContent = bits ? Math.ceil(bits / 8) : '—';
-      qs('#fits-in', root).textContent = !bits ? '—' : bits <= 8 ? 'uint8' : bits <= 16 ? 'uint16' : bits <= 32 ? 'uint32' : bits <= 64 ? 'uint64' : 'BigInt';
+      qs('#bit-count', root).textContent = bits || '–';
+      qs('#byte-count', root).textContent = bits ? Math.ceil(bits / 8) : '–';
+      qs('#fits-in', root).textContent = !bits ? '–' : bits <= 8 ? 'uint8' : bits <= 16 ? 'uint16' : bits <= 32 ? 'uint32' : bits <= 64 ? 'uint64' : 'BigInt';
 
       qsa('[data-copy-src]', root).forEach((b) => { b.dataset.copy = qs(`#${b.dataset.copySrc}`, root).value; });
 
