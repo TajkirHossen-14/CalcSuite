@@ -88,7 +88,7 @@ export default {
   resultLabel: 'Current value',
   how: `
     <p>The scientific keypad reuses the exact same <code>Calculator</code> class as the simple
-    calculator and extends it — a textbook case for <code>class ScientificCalculator extends Calculator</code>.
+    calculator and extends it – a textbook case for <code>class ScientificCalculator extends Calculator</code>.
     Binary operators (+, −, ×, ÷, mod, xʸ) still flow through the parent state machine; the new
     keys are <em>unary</em> and act immediately on the displayed number.</p>
     <code class="formula">sin/cos/tan  → Math.sin(x·π/180) in DEG, Math.sin(x) in RAD
