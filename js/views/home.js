@@ -11,26 +11,67 @@ export function renderHome()
   const favorites = getFavorites().map(getToolByKey).filter(Boolean);
   const recents = getRecents().map(getToolByKey).filter(Boolean).slice(0, 4);
 
+  /* Animated illustration: a calculator card with drifting result chips. */
+  const keys = ['7', '8', '9', '÷', '4', '5', '6', '×', '1', '2', '3', '−', '0', '.', '=', '+'];
+  const calcKeysHTML = keys.map((k, i) => {
+    const op = '÷×−+'.includes(k) ? ' is-op' : '';
+    const eq = k === '=' ? ' is-eq' : '';
+    return `<span class="calc-key${op}${eq}" style="animation-delay:-${(i * 0.42).toFixed(2)}s">${k}</span>`;
+  }).join('');
+
   const view = createEl('div', { class: 'route-view' });
   view.innerHTML = `
     <section class="hero" id="hero-section">
-      <span class="hero-eyebrow"><i class="fa-solid fa-bolt" aria-hidden="true"></i> ${TOOL_COUNT_LABEL} unified tools</span>
-      <h1>Every calculator and converter, <em>in one modern place</em>.</h1>
-      <p class="hero-lead">
-        CalcSuite replaces hundreds of single-direction pages with a handful of unified,
-        bidirectional tools. Results update as you type, every conversion direction lives on
-        one screen, and the whole thing runs offline in your browser.
-      </p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#/calculators"><i class="fa-solid fa-calculator"></i> Browse Calculators</a>
-        <a class="btn" href="#/converters"><i class="fa-solid fa-right-left"></i> Browse Converters</a>
-        <a class="btn btn-ghost" href="#/converters/currency"><i class="fa-solid fa-coins"></i> Live Currency Rates</a>
+      <div class="hero-backdrop" aria-hidden="true">
+        <span class="hero-grid"></span>
+        <span class="hero-blob hero-blob--1"></span>
+        <span class="hero-blob hero-blob--2"></span>
       </div>
-      <div class="hero-stats">
-        <div class="hero-stat"><strong>${countTools('calculators')}</strong><span>Calculators</span></div>
-        <div class="hero-stat"><strong>${countTools('converters')}</strong><span>Converters</span></div>
-        <div class="hero-stat"><strong>${CATEGORIES.length}</strong><span>Categories</span></div>
-        <div class="hero-stat"><strong>0 kb</strong><span>Framework code</span></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <span class="hero-eyebrow"><i class="fa-solid fa-bolt" aria-hidden="true"></i> ${TOOL_COUNT_LABEL} unified tools</span>
+          <h1>Every calculator and converter, <em>in one modern place</em>.</h1>
+          <p class="hero-lead">
+            CalcSuite replaces hundreds of single-direction pages with a handful of unified,
+            bidirectional tools. Results update as you type, every conversion direction lives on
+            one screen, and the whole thing runs offline in your browser.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#/calculators"><i class="fa-solid fa-calculator"></i> Browse Calculators</a>
+            <a class="btn" href="#/converters"><i class="fa-solid fa-right-left"></i> Browse Converters</a>
+            <a class="btn btn-ghost" href="#/converters/currency"><i class="fa-solid fa-coins"></i> Live Currency Rates</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat"><strong>${countTools('calculators')}</strong><span>Calculators</span></div>
+            <div class="hero-stat"><strong>${countTools('converters')}</strong><span>Converters</span></div>
+            <div class="hero-stat"><strong>${CATEGORIES.length}</strong><span>Categories</span></div>
+            <div class="hero-stat"><strong>0 kb</strong><span>Framework code</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <span class="hero-halo"></span>
+          <span class="hero-orbit orbit-a"></span>
+          <span class="hero-orbit orbit-b"></span>
+          <div class="calc-card">
+            <div class="calc-card-bar"><span></span><span></span><span></span></div>
+            <div class="calc-screen">
+              <span class="calc-expr">12 × 8</span>
+              <strong class="calc-result">96</strong>
+            </div>
+            <div class="calc-keys">${calcKeysHTML}</div>
+          </div>
+          <div class="converter-card">
+            <div class="hero-conv-head"><i class="fa-solid fa-right-left"></i> Unit converter</div>
+            <div class="hero-conv-rows">
+              <div class="hero-conv-row"><span class="hero-conv-val">12</span><span class="hero-conv-unit">kg</span></div>
+              <div class="hero-conv-row"><span class="hero-conv-val">26.455</span><span class="hero-conv-unit">lb</span></div>
+            </div>
+          </div>
+          <span class="float-chip chip-a"><i class="fa-solid fa-percent"></i> 50%</span>
+          <span class="float-chip chip-b"><i class="fa-solid fa-coins"></i> $120</span>
+          <span class="float-chip chip-c"><i class="fa-solid fa-heart-pulse"></i> BMI 22.5</span>
+        </div>
       </div>
     </section>
 
@@ -48,7 +89,7 @@ export function renderHome()
 
     <div class="home-search" role="search">
       <i class="fa-solid fa-magnifying-glass search-icon" aria-hidden="true"></i>
-      <input type="search" id="home-search" placeholder="Search ${TOOL_COUNT_LABEL} tools — try “percentage”, “hex”, “bmi”…"
+      <input type="search" id="home-search" placeholder="Search ${TOOL_COUNT_LABEL} tools – try “percentage”, “hex”, “bmi”…"
              aria-label="Filter tools" autocomplete="off">
     </div>
 
@@ -106,6 +147,6 @@ export function renderHome()
   });
 
   wireFavStars(view);
-  document.title = 'CalcSuite — Every calculator and converter you need';
+  document.title = 'CalcSuite – Every Calculator and Converter';
   return view;
 }
