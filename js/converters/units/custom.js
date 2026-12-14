@@ -10,14 +10,14 @@ export default {
   resultLabel: 'Converted value',
   how: `
     <p>Every linear converter in CalcSuite is the same three-line function with a different
-    constant. This page exposes that constant so you can define units we have never heard of —
+    constant. This page exposes that constant so you can define units we have never heard of –
     price per kilo, pages per hour, coffee beans per cup.</p>
     <code class="formula">1 unitA = factor × unitB
 B = A × factor        (forward)
 A = B ÷ factor        (reverse)</code>
     <h4>Optional offset</h4>
     <p>Ticking “apply an offset” switches to the affine form <code>B = A × factor + offset</code>,
-    which covers scales that don't share a zero point — the same shape as the Celsius/Fahrenheit
+    which covers scales that don't share a zero point – the same shape as the Celsius/Fahrenheit
     relationship (<code>factor 1.8, offset 32</code>).</p>
     <p>Your definitions are saved to <code>localStorage</code>, so a converter you build today is
     still here tomorrow.</p>`,
