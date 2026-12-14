@@ -43,8 +43,8 @@ export default {
     rarely agree.</p>
     <h4>Elapsed days</h4>
     <p>Subtract the two timestamps and divide by 86 400 000 milliseconds. Both dates are normalised
-    to local midnight first, so daylight-saving transitions — which make some days 23 or 25 hours
-    long — cannot introduce a rounding error.</p>
+    to local midnight first, so daylight-saving transitions – which make some days 23 or 25 hours
+    long – cannot introduce a rounding error.</p>
     <h4>Calendar span</h4>
     <p>"1 year, 2 months, 5 days" cannot be derived from a day count, because a year is not a fixed
     number of days. The span is built by subtracting the year, month and day fields separately and
@@ -120,7 +120,7 @@ export default {
       const bdays = businessDays(start, end) + (inclusive && ![0, 6].includes(end.getDay()) ? 1 : 0);
 
       ctx.setResult(`${fmt(days)} day${days === 1 ? '' : 's'}`,
-        `${years ? `${years} yr ` : ''}${months ? `${months} mo ` : ''}${remDays} d — ${long(start)} → ${long(end)}${reversed ? ' (dates swapped)' : ''}`,
+        `${years ? `${years} yr ` : ''}${months ? `${months} mo ` : ''}${remDays} d – ${long(start)} → ${long(end)}${reversed ? ' (dates swapped)' : ''}`,
         { copy: String(days) });
 
       qs('#diff-stats', root).innerHTML = [
