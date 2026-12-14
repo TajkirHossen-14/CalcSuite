@@ -36,7 +36,7 @@ export default unitTool({
   ],
   how: `${factorHow('power', 'watts', [
     '1 mechanical horsepower = 550 ft·lb/s = 745.6999 W',
-    '1 metric horsepower (PS) = 735.49875 W — car brochures often mix the two',
+    '1 metric horsepower (PS) = 735.49875 W – car brochures often mix the two',
     '1 BTU/h = 0.293071 W; an air conditioner rated 12,000 BTU/h draws about 3.5 kW of cooling',
     '1 ton of refrigeration = 12,000 BTU/h = 3.517 kW'
   ])}
