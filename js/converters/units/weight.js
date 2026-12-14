@@ -28,11 +28,11 @@ export default unitTool({
     { label: 'st → kg', from: 'st', to: 'kg', value: 11 }
   ],
   how: `${factorHow('mass', 'kilograms', [
-    '1 pound = 0.45359237 kg — the exact international definition',
+    '1 pound = 0.45359237 kg – the exact international definition',
     '1 ounce = 1/16 lb = 28.349523125 g',
     '1 stone = 14 lb = 6.35029318 kg (still used for body weight in the UK)',
     '1 US short ton = 2,000 lb; 1 UK long ton = 2,240 lb; 1 tonne = 1,000 kg',
-    '1 troy ounce = 31.1034768 g — used for gold and silver, not the same as a regular ounce'
+    '1 troy ounce = 31.1034768 g – used for gold and silver, not the same as a regular ounce'
   ])}
   <h4>Mass or weight?</h4>
   <p>Strictly, kilograms measure mass and newtons measure weight (the force gravity exerts on that
