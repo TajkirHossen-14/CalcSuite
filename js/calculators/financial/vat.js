@@ -19,7 +19,7 @@ export default {
 Removing tax   net   = gross / (1 + rate/100)
                 tax   = gross − net</code>
     <h4>Why you can't just subtract the percentage</h4>
-    <p>To strip 20% VAT from a €120 gross price you divide by 1.2 to get €100 — you do <em>not</em>
+    <p>To strip 20% VAT from a €120 gross price you divide by 1.2 to get €100 – you do <em>not</em>
     subtract 20% of 120 (which would wrongly give €96). The tax was calculated on the smaller net
     figure, so removing it means undoing a multiplication.</p>
     <p>A handy shortcut for 20%: the VAT portion of a gross price is exactly one sixth of it.</p>
