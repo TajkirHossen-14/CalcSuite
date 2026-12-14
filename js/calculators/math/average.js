@@ -32,7 +32,7 @@ mode   = the value that occurs most often (there can be several, or none)</code>
     <ul>
       <li><strong>Mean</strong> uses every value, which also means one outlier drags it around.
       Nine people earning 30k and one earning 1M have a mean salary of 127k.</li>
-      <li><strong>Median</strong> only cares about position, so it survives outliers — that's why
+      <li><strong>Median</strong> only cares about position, so it survives outliers – that's why
       incomes and house prices are reported as medians.</li>
       <li><strong>Mode</strong> is the only average that works on categories, and the only one that
       can legitimately not exist.</li>
