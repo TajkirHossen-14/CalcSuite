@@ -32,13 +32,13 @@ export default unitTool({
   how: `${factorHow('energy', 'joules', [
     '1 watt-hour = 1 W × 3,600 s = 3,600 J, so 1 kWh = 3.6 MJ',
     '1 food Calorie (capital C) = 1 kcal = 4,184 J',
-    '1 BTU = 1,055.06 J — the heat that raises one pound of water by 1 °F',
+    '1 BTU = 1,055.06 J – the heat that raises one pound of water by 1 °F',
     '1 electronvolt = 1.602176634 × 10⁻¹⁹ J (an exact SI definition since 2019)'
   ])}
   <h4>Energy vs power</h4>
   <p>Power is a rate, energy is an amount: energy = power × time. A 2 kW heater running for
   90 minutes uses 2 × 1.5 = 3 kWh. Confusing the two is the single most common mistake on
-  electricity bills — the tariff is per kWh (energy), not per kW (power).</p>
+  electricity bills – the tariff is per kWh (energy), not per kW (power).</p>
   <h4>Calories, twice over</h4>
   <p>The "calorie" on a nutrition label is actually a kilocalorie: 4,184 J. The scientific
   lowercase calorie is a thousand times smaller. Both are listed so you can pick deliberately.</p>`
