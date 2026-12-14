@@ -21,7 +21,7 @@ export default {
     square root of the variance, which is itself the average squared distance from the mean.</p>
     <code class="formula">mean      x̄ = Σx / n
 variance  σ² = Σ(x − x̄)² / n        (population)
-          s² = Σ(x − x̄)² / (n − 1)  (sample — Bessel's correction)
+          s² = Σ(x − x̄)² / (n − 1)  (sample – Bessel's correction)
 std dev   σ = √σ²</code>
     <h4>Why n − 1 for a sample?</h4>
     <p>When your numbers are a <em>sample</em> drawn from a larger population, the sample mean sits
