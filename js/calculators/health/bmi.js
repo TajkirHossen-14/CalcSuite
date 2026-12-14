@@ -30,12 +30,12 @@ Imperial  BMI = 703 × lb / in²      (703 converts the units)</code>
     <h4>Why the square?</h4>
     <p>Body mass scales roughly with volume (height cubed), but humans get wider as well as taller
     in a way that lands closer to height squared in practice. That approximation is why BMI
-    systematically over-rates tall people and under-rates short ones — an acknowledged flaw of the
+    systematically over-rates tall people and under-rates short ones – an acknowledged flaw of the
     index since Quetelet devised it in the 1830s.</p>
     <h4>Its real limits</h4>
     <p>BMI cannot tell muscle from fat, ignores where fat is stored, and was derived from European
     adults, so it is a screening signal only. A muscular athlete can score "obese" while being
-    perfectly healthy. Waist-to-height ratio — keep your waist under half your height — is a useful
+    perfectly healthy. Waist-to-height ratio – keep your waist under half your height – is a useful
     companion measure, so it's shown alongside.</p>`,
 
   body: () => `
@@ -108,8 +108,8 @@ Imperial  BMI = 703 × lb / in²      (703 converts the units)</code>
         ['Difference to healthy', bmi < 18.5 ? `${fmtFixed(healthyMin - kg, 1)} kg to gain` : bmi > 24.9 ? `${fmtFixed(kg - healthyMax, 1)} kg to lose` : 'Already in range'],
         ['BMI prime', fmt(bmi / 25, 3)],
         ['Ponderal index', `${fmt(kg / metres ** 3, 2)} kg/m³`],
-        ['Waist-to-height', waistCm ? fmt(waistCm / (metres * 100), 3) : '—'],
-        ['Waist verdict', waistCm ? (waistCm / (metres * 100) < 0.5 ? 'Within guidance (<0.5)' : 'Above guidance') : '—']
+        ['Waist-to-height', waistCm ? fmt(waistCm / (metres * 100), 3) : '–'],
+        ['Waist verdict', waistCm ? (waistCm / (metres * 100) < 0.5 ? 'Within guidance (<0.5)' : 'Above guidance') : '–']
       ].map(([l, v]) => `<div class="stat"><div class="stat-label">${l}</div><div class="stat-value">${v}</div></div>`).join('');
     };
 
