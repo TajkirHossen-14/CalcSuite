@@ -34,7 +34,7 @@ export default unitTool({
     '1 km/h = 1000/3600 = 0.2777… m/s',
     '1 mph = 0.44704 m/s exactly (1,609.344 m ÷ 3,600 s)',
     '1 knot = 1 nautical mile per hour = 0.514444 m/s',
-    'Mach 1 ≈ 340.29 m/s at sea level and 15 °C — it falls with temperature, so this is an approximation'
+    'Mach 1 ≈ 340.29 m/s at sea level and 15 °C – it falls with temperature, so this is an approximation'
   ])}
   <h4>Pace is the odd one out</h4>
   <p>Minutes per kilometre is an <em>inverse</em> measure: the faster you go, the smaller the number.
