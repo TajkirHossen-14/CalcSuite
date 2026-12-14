@@ -90,8 +90,8 @@ With regular deposits (added at the end of each period):
         ['Effective rate (APY)', `${fmt(apy * 100, 4)}%`],
         ['Growth multiple', `${fmt(final / (P || 1), 4)}×`],
         ['Interest as % of total', `${fmt((interest / (final || 1)) * 100, 2)}%`],
-        ['Doubling time', Number.isFinite(doubling) ? `${fmt(doubling, 2)} years` : '—'],
-        ['Rule of 72 estimate', r > 0 ? `${fmt(72 / (r * 100), 2)} years` : '—'],
+        ['Doubling time', Number.isFinite(doubling) ? `${fmt(doubling, 2)} years` : '–'],
+        ['Rule of 72 estimate', r > 0 ? `${fmt(72 / (r * 100), 2)} years` : '–'],
         ['Periods', mode === 'simple' ? '1 per year' : `${fmt(N)} total`]
       ].map(([l, v]) => `<div class="stat"><div class="stat-label">${l}</div><div class="stat-value">${v}</div></div>`).join('');
 
