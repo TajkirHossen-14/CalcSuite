@@ -50,7 +50,7 @@ export default {
     <code class="formula">Number → Roman : greedily subtract the largest value that still fits
 Roman → Number : scan right-to-left, subtract any symbol smaller than the one after it</code>
     <p>The greedy table already contains the six subtractive pairs (CM, CD, XC, XL, IX, IV), which
-    is what guarantees canonical output — 1990 becomes MCMXC, never MXM.</p>
+    is what guarantees canonical output – 1990 becomes MCMXC, never MXM.</p>
     <h4>Beyond 3,999</h4>
     <p>Classical numerals stop at MMMCMXCIX (3,999). For larger values the Romans used a
     <em>vinculum</em>: an overline meaning "×1000", so V̄ is 5,000 and X̄ is 10,000. This converter
@@ -75,9 +75,9 @@ Roman → Number : scan right-to-left, subtract any symbol smaller than the one 
     </div>
     <p class="field-error" id="rom-error"></p>
     <div class="stat-grid mt-4">
-      <div class="stat"><div class="stat-label">Breakdown</div><div class="stat-value" id="breakdown" style="font-size:var(--fs-sm)">—</div></div>
-      <div class="stat"><div class="stat-label">Symbol count</div><div class="stat-value" id="sym-count">—</div></div>
-      <div class="stat"><div class="stat-label">Year reading</div><div class="stat-value" id="year-read" style="font-size:var(--fs-sm)">—</div></div>
+      <div class="stat"><div class="stat-label">Breakdown</div><div class="stat-value" id="breakdown" style="font-size:var(--fs-sm)">–</div></div>
+      <div class="stat"><div class="stat-label">Symbol count</div><div class="stat-value" id="sym-count">–</div></div>
+      <div class="stat"><div class="stat-label">Year reading</div><div class="stat-value" id="year-read" style="font-size:var(--fs-sm)">–</div></div>
     </div>`,
 
   init(root, ctx) {
@@ -90,9 +90,9 @@ Roman → Number : scan right-to-left, subtract any symbol smaller than the one 
       const parts = [];
       let rest = n;
       TABLE.forEach(([value, symbol]) => { while (rest >= value) { parts.push(`${symbol}=${fmt(value)}`); rest -= value; } });
-      qs('#breakdown', root).textContent = parts.slice(0, 8).join(' + ') || '—';
+      qs('#breakdown', root).textContent = parts.slice(0, 8).join(' + ') || '–';
       qs('#sym-count', root).textContent = [...roman.replace(/\u0304/g, '')].length;
-      qs('#year-read', root).textContent = n >= 1000 && n <= 2999 ? `Often a year: ${n}` : '—';
+      qs('#year-read', root).textContent = n >= 1000 && n <= 2999 ? `Often a year: ${n}` : '–';
     };
 
     const fromNumber = () => {
@@ -114,7 +114,7 @@ Roman → Number : scan right-to-left, subtract any symbol smaller than the one 
       romEl.classList.remove('is-invalid');
       err.textContent = '';
       silent = true; numEl.value = n; silent = false;
-      qs('#canon-hint', root).textContent = isCanonical(raw, n) ? 'Canonical form' : `Non-standard — the usual spelling is ${toRoman(n)}`;
+      qs('#canon-hint', root).textContent = isCanonical(raw, n) ? 'Canonical form' : `Non-standard – the usual spelling is ${toRoman(n)}`;
       ctx.setResult(fmt(n), `<span class="mono">${raw.toUpperCase()}</span> as a number`, { copy: String(n) });
       paintExtras(n, toRoman(n) || raw);
     };
