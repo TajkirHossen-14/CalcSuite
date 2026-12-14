@@ -30,7 +30,7 @@ export default unitTool({
   how: `${factorHow('frequency', 'hertz', [
     '1 Hz = one cycle per second',
     '1 kHz = 10³ Hz, 1 MHz = 10⁶ Hz, 1 GHz = 10⁹ Hz',
-    '1 RPM = 1/60 Hz — 3,000 RPM is exactly 50 Hz',
+    '1 RPM = 1/60 Hz – 3,000 RPM is exactly 50 Hz',
     '1 rad/s = 1/(2π) Hz, because one full turn is 2π radians'
   ])}
   <h4>Period is the reciprocal</h4>
