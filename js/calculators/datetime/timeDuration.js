@@ -47,7 +47,7 @@ const row = (value = '1:30:00', op = 'add') => `
       </select>
     </td>
     <td><input type="text" class="d-value" value="${value}" placeholder="1:30:00 or 90m" aria-label="Duration"></td>
-    <td class="mono d-parsed">—</td>
+    <td class="mono d-parsed">–</td>
     <td><button class="icon-btn btn-sm js-remove" type="button" title="Remove row"><i class="fa-regular fa-trash-can"></i></button></td>
   </tr>`;
 
@@ -65,11 +65,11 @@ h = ⌊total ÷ 3600⌋   m = ⌊total ÷ 60⌋ mod 60   s = total mod 60</code>
     <code>3d 4h</code>, or a bare number, which is read as minutes.</p>
     <h4>Overnight spans</h4>
     <p>In the "between two times" mode, an end time earlier than the start is assumed to cross
-    midnight and a day is added — the behaviour a night-shift timesheet needs. Unpaid breaks are
+    midnight and a day is added – the behaviour a night-shift timesheet needs. Unpaid breaks are
     subtracted after the span is computed.</p>
     <h4>Decimal hours</h4>
     <p>Payroll systems usually want decimal hours rather than minutes, where 7 h 30 m is 7.5 and
-    <em>not</em> 7.30. That conversion — total seconds ÷ 3600 — is the single most common source of
+    <em>not</em> 7.30. That conversion – total seconds ÷ 3600 – is the single most common source of
     timesheet errors, so it is shown for every result.</p>`,
 
   body: () => `
@@ -124,7 +124,7 @@ h = ⌊total ÷ 3600⌋   m = ⌊total ÷ 60⌋ mod 60   s = total mod 60</code>
         total += qs('.d-op', r).value === 'sub' ? -seconds : seconds;
       });
 
-      if (bad) return ctx.setError(`${bad} duration${bad === 1 ? '' : 's'} could not be read — try 1:30:00 or 90m`);
+      if (bad) return ctx.setError(`${bad} duration${bad === 1 ? '' : 's'} could not be read – try 1:30:00 or 90m`);
 
       ctx.setResult(formatDuration(total),
         `<span class="mono">${fmtFixed(total / 3600, 4)}</span> decimal hours · <span class="mono">${fmt(Math.round(total / 60))}</span> minutes`,
@@ -169,8 +169,8 @@ h = ⌊total ÷ 3600⌋   m = ⌊total ÷ 60⌋ mod 60   s = total mod 60</code>
         ['Over ' + days + ' days', formatDuration(net * days)],
         ['Hours over ' + days + ' days', fmtFixed(hours * days, 2)],
         ['Crosses midnight', overnight ? 'Yes' : 'No'],
-        ['Pay for one day', rate > 0 ? fmtFixed(hours * rate, 2) : '—'],
-        ['Pay for ' + days + ' days', rate > 0 ? fmtFixed(hours * rate * days, 2) : '—']
+        ['Pay for one day', rate > 0 ? fmtFixed(hours * rate, 2) : '–'],
+        ['Pay for ' + days + ' days', rate > 0 ? fmtFixed(hours * rate * days, 2) : '–']
       ].map(tile).join('');
     };
 
