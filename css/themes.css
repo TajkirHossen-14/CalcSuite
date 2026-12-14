@@ -51,6 +51,14 @@
   background-image: linear-gradient(180deg, rgba(255, 255, 255, .025), transparent 40%);
 }
 
+/* Light theme: a slightly firmer edge and a small lift so cards read clearly */
+:root[data-theme='light'] .tool-card,
+:root[data-theme='light'] .panel {
+  border-color: #d2ddec;
+  box-shadow: var(--shadow-sm);
+}
+:root[data-theme='light'] .tool-card:hover { box-shadow: var(--shadow-md); }
+
 /* Light theme keeps result panels tinted rather than glowing */
 :root[data-theme='light'] .result-panel {
   background: rgba(47, 95, 196, .05);
