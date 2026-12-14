@@ -241,7 +241,7 @@ export default {
   resultLabel: 'Cipher text',
   how: `
     <p>A <strong>cipher</strong> scrambles a message so only someone with the key can read it.
-    The five here are <em>classical</em> ciphers — the ones used before computers, worked out with
+    The five here are <em>classical</em> ciphers – the ones used before computers, worked out with
     pencil and paper. They are wonderful for puzzles, escape rooms, geocaching and CTF challenges,
     and they are how cryptography is taught. None of them is secure today; a phone can break any of
     them in milliseconds.</p>
@@ -250,21 +250,21 @@ export default {
     <p>Every cipher on this page replaces letters rather than rearranging them. The difference is
     whether the replacement alphabet ever changes:</p>
     <ul>
-      <li><strong>Caesar shift</strong> — slide the alphabet along by a fixed number. Julius Caesar
+      <li><strong>Caesar shift</strong> – slide the alphabet along by a fixed number. Julius Caesar
       reportedly used a shift of 3, so <span class="mono">A→D</span>. The key is just that number,
       which means there are only 25 useful keys.</li>
-      <li><strong>ROT13</strong> — a Caesar shift of exactly 13. Because 13 is half of 26, applying
+      <li><strong>ROT13</strong> – a Caesar shift of exactly 13. Because 13 is half of 26, applying
       it twice returns the original text, so one operation both hides and reveals. Usenet used it
       to cover spoilers and punchlines.</li>
-      <li><strong>Atbash</strong> — reverse the alphabet: <span class="mono">A↔Z</span>,
+      <li><strong>Atbash</strong> – reverse the alphabet: <span class="mono">A↔Z</span>,
       <span class="mono">B↔Y</span>. It comes from Hebrew scribal tradition and appears in the Book
       of Jeremiah. It has no key at all, and it is also its own inverse.</li>
-      <li><strong>Vigenère</strong> — a keyword sets a <em>different</em> shift for each position,
+      <li><strong>Vigenère</strong> – a keyword sets a <em>different</em> shift for each position,
       repeating as it goes. With the key <span class="mono">KEY</span>, the first letter shifts by
       K (10), the second by E (4), the third by Y (24), then it starts over. This is
       <em>polyalphabetic</em>, and for three centuries it was called
       <span class="mono">le chiffre indéchiffrable</span>.</li>
-      <li><strong>A1Z26</strong> — not really encryption, just a substitution of numbers for
+      <li><strong>A1Z26</strong> – not really encryption, just a substitution of numbers for
       letters: <span class="mono">A=1 … Z=26</span>. It is the classic first layer of a puzzle.</li>
     </ul>
 
@@ -275,7 +275,7 @@ export default {
     <code class="formula">score = Σ (observed − expected)² ÷ expected
 expected = English frequency × total letters</code>
     <p>The lowest score is almost always the right answer. That is exactly what the
-    <strong>Solve without the key</strong> panel does — it tries all 26 shifts and ranks them, which
+    <strong>Solve without the key</strong> panel does – it tries all 26 shifts and ranks them, which
     is why a single-key cipher offers no real protection. Vigenère resists this, because each
     position uses a different alphabet and the frequencies genuinely do flatten out; it needs the
     longer Kasiski or Friedman analysis instead.</p>
@@ -283,7 +283,7 @@ expected = English frequency × total letters</code>
     <h4>What is preserved</h4>
     <p>The letter ciphers keep your capitalisation, spaces, digits and punctuation exactly as typed
     and only move A–Z, so word shapes stay visible. Real cryptography deliberately destroys those
-    clues — a reminder that these are puzzles, not protection. A1Z26 is the exception: it handles
+    clues – a reminder that these are puzzles, not protection. A1Z26 is the exception: it handles
     letters only and reports anything it had to drop.</p>`,
 
   body: () => `
@@ -411,7 +411,7 @@ expected = English frequency × total letters</code>
               ${ranked.map(({ shift, text, score }, i) => `
                 <tr${i === 0 ? ' class="is-best"' : ''}>
                   <td class="mono">${shift}</td>
-                  <td class="mono">${Number.isFinite(score) ? score.toFixed(1) : '—'}</td>
+                  <td class="mono">${Number.isFinite(score) ? score.toFixed(1) : '–'}</td>
                   <td class="mono" style="word-break:break-word">${escapeHTML(text.slice(0, 70))}${text.length > 70 ? '…' : ''}</td>
                   <td><button class="btn btn-sm" type="button" data-use-shift="${shift}">Use</button></td>
                 </tr>`).join('')}
@@ -449,7 +449,7 @@ expected = English frequency × total letters</code>
       if (resultLabel) resultLabel.textContent = decoding ? 'Plain text' : 'Cipher text';
 
       const trimmed = input.trim();
-      ctx.setResult(out || '—',
+      ctx.setResult(out || '–',
         trimmed
           ? `${decoding ? 'Deciphered' : 'Enciphered'} with <strong>${escapeHTML(cipher.name)}</strong>${cipher.key === 'shift' ? ` · shift ${keys.shift}` : ''}${cipher.key === 'keyword' && keys.keyword.trim() ? ` · key <span class="mono">${escapeHTML(keys.keyword.trim().toUpperCase())}</span>` : ''}`
           : '',
