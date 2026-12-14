@@ -20,7 +20,7 @@ original = final / (1 − d/100)          (working backwards)</code>
     <p>The stacked mode multiplies each rate in turn and reports the single equivalent discount, so
     you can see exactly what a promotion is really worth.</p>
     <h4>Reverse mode</h4>
-    <p>Given what you paid and what the ticket said, reverse mode recovers the discount percentage —
+    <p>Given what you paid and what the ticket said, reverse mode recovers the discount percentage –
     useful for checking whether the "was" price on a sale tag is doing what it claims.</p>`,
 
   body: () => `
