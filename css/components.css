@@ -571,8 +571,8 @@ table.data-table { width: 100%; border-collapse: collapse; font-size: var(--fs-s
 }
 /* Phones: compact the hero so it still fits one screen */
 @media (max-width: 600px) {
-  .hero { padding: 1.25rem; }
-  .hero-visual { max-width: 220px; aspect-ratio: 1 / 1.05; }
+  .hero { padding: 1.15rem; }
+  .hero-visual { max-width: 215px; aspect-ratio: 1 / 1.05; }
   .hero h1 { font-size: 1.85rem; }
   .hero-lead { font-size: var(--fs-sm); }
   .hero-actions { margin-top: .85rem; gap: .45rem; }
@@ -582,7 +582,7 @@ table.data-table { width: 100%; border-collapse: collapse; font-size: var(--fs-s
     grid-template-columns: repeat(4, auto);
     justify-content: space-between;
     gap: .5rem;
-    margin-top: .85rem;
+    margin-top: .7rem;
   }
   .hero-stat strong { font-size: 1.05rem; }
   .hero-stat span { font-size: .55rem; letter-spacing: .04em; white-space: nowrap; }
