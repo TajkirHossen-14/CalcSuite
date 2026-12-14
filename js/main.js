@@ -42,7 +42,7 @@ class ThemeManager {
     }
     root.setAttribute('data-theme', theme);
     const meta = qs('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', theme === 'dark' ? '#0b0d13' : '#f5f6fb');
+    if (meta) meta.setAttribute('content', theme === 'dark' ? '#060a15' : '#f4f7fd');
     if (this.button) this.button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`);
   }
 
@@ -163,7 +163,7 @@ else wideQuery.addListener(onWide);
 on(document, 'click', '[data-copy]', async (event, el) => {
   event.preventDefault();
   const text = el.dataset.copy;
-  if (!text || text === '—') { toast('Nothing to copy yet', 'fa-solid fa-circle-info'); return; }
+  if (!text || text === '–') { toast('Nothing to copy yet', 'fa-solid fa-circle-info'); return; }
   const ok = await copyToClipboard(text);
   toast(ok ? (el.dataset.copyMessage || 'Copied to clipboard') : 'Copy failed',
     ok ? 'fa-solid fa-circle-check' : 'fa-solid fa-triangle-exclamation');
@@ -229,6 +229,6 @@ if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
   });
 }
 
-console.info(`%cCalcSuite%c ${TOOLS.length} tools ready — vanilla JS, no frameworks.`,
-  'background:linear-gradient(90deg,#7c6cff,#2ee6c5);color:#0b0d13;font-weight:700;padding:2px 6px;border-radius:4px',
+console.info(`%cCalcSuite%c ${TOOLS.length} tools ready – vanilla JS, no frameworks.`,
+  'background:linear-gradient(90deg,#2563eb,#38bdf8);color:#050b16;font-weight:700;padding:2px 6px;border-radius:4px',
   'color:#98a3b8');
