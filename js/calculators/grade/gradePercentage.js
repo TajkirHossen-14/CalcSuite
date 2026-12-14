@@ -68,7 +68,7 @@ const assignmentRow = (name = '', score = '', total = 100, weight = '') => `
     <td><input type="number" class="a-score" value="${score}" step="any" min="0" aria-label="Score earned"></td>
     <td><input type="number" class="a-total" value="${total}" step="any" min="0" aria-label="Score possible"></td>
     <td><input type="number" class="a-weight" value="${weight}" step="any" min="0" placeholder="equal" aria-label="Weight"></td>
-    <td class="mono a-pct">—</td>
+    <td class="mono a-pct">–</td>
     <td><button class="icon-btn btn-sm js-remove" type="button" title="Remove row"><i class="fa-regular fa-trash-can"></i></button></td>
   </tr>`;
 
@@ -79,14 +79,14 @@ export default {
     earned, rescaled to a hundred.</p>
     <code class="formula">percentage = (score ÷ total) × 100</code>
     <h4>Weighted courses</h4>
-    <p>Most courses are not a single test. When each component carries its own weight — homework
-    20%, midterm 30%, final 50% — the overall grade is the weighted mean of the component
+    <p>Most courses are not a single test. When each component carries its own weight – homework
+    20%, midterm 30%, final 50% – the overall grade is the weighted mean of the component
     percentages, not the raw sum of points:</p>
     <code class="formula">overall = Σ(percentageᵢ × weightᵢ) ÷ Σ(weightᵢ)</code>
     <p>Leaving the weight column blank makes every listed assignment count equally, which is the
     same as giving them all the same weight. Because the divisor is the sum of the weights you
     actually entered, the figures stay meaningful even when your weights do not add up to exactly
-    100 — useful mid-semester when some components have not been graded yet.</p>
+    100 – useful mid-semester when some components have not been graded yet.</p>
     <h4>About the letter scales</h4>
     <p>Letter boundaries are institutional conventions, not mathematics. The five scales offered
     here cover the Bangladesh / UGC 4.00 scale (the default), the common US cut-offs with and
@@ -95,7 +95,7 @@ export default {
     at all.</p>
     <h4>The Bangladesh / UGC scale</h4>
     <p>Used by Bangladeshi universities and widely across South Asia, this scale moves in quarter
-    points and has <strong>no C− and no D+</strong> — below C the next step is D, and anything under
+    points and has <strong>no C− and no D+</strong> – below C the next step is D, and anything under
     40% is F. When it is selected the tool also reports the matching grade point, which you can feed
     straight into the <a href="#/calculators/gpa">GPA Calculator</a>.</p>
     <div class="table-wrap">
@@ -181,10 +181,10 @@ export default {
           const total = Number(qs('.a-total', row).value);
           const rawWeight = qs('.a-weight', row).value.trim();
           const cell = qs('.a-pct', row);
-          if (!isNumber(score) || !isNumber(total) || total <= 0) { cell.textContent = '—'; return; }
+          if (!isNumber(score) || !isNumber(total) || total <= 0) { cell.textContent = '–'; return; }
           const pct = (score / total) * 100;
           const weight = rawWeight === '' ? 1 : Number(rawWeight);
-          if (!isNumber(weight) || weight < 0) { cell.textContent = '—'; return; }
+          if (!isNumber(weight) || weight < 0) { cell.textContent = '–'; return; }
           cell.textContent = `${fmtFixed(pct, 1)}%`;
           weighted += pct * weight;
           weightSum += weight;
@@ -197,7 +197,7 @@ export default {
         percent = weighted / weightSum;
         const declared = qsa('.asg-row', root).filter((r) => qs('.a-weight', r).value.trim() !== '').length;
         qs('#weight-note', root).textContent = declared
-          ? `Weights total ${fmt(weightSum, 2)}${Math.abs(weightSum - 100) < 0.01 ? ' — a complete course' : ' — results are normalised to this total'}`
+          ? `Weights total ${fmt(weightSum, 2)}${Math.abs(weightSum - 100) < 0.01 ? ' – a complete course' : ' – results are normalised to this total'}`
           : 'No weights entered, so every assignment counts equally.';
         detail = `Weighted mean of <span class="mono">${counted}</span> assignment${counted === 1 ? '' : 's'}`;
         tiles = [
