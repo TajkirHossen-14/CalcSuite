@@ -153,7 +153,7 @@ const SAMPLES = [
 export default {
   resultLabel: 'Morse code',
   how: `
-    <p>Morse code represents each character as a short sequence of two symbols — a
+    <p>Morse code represents each character as a short sequence of two symbols – a
     <strong>dot</strong> (·) and a <strong>dash</strong> (−). Samuel Morse and Alfred Vail designed
     it in the 1840s so that a single on/off telegraph key could carry language, and the
     International Telecommunication Union still standardises it today.</p>
@@ -172,10 +172,10 @@ gap between words   = 7 units</code>
     <p>Morse has no notion of upper and lower case, so <span class="mono">Hello</span> and
     <span class="mono">HELLO</span> encode identically and always decode back as capitals. It also
     has no code for most symbols. This is the opposite of the Base64 and hex conversions elsewhere
-    in CalcSuite, which are perfectly reversible — anything Morse cannot represent is reported
+    in CalcSuite, which are perfectly reversible – anything Morse cannot represent is reported
     rather than silently dropped.</p>
     <h4>The audio</h4>
-    <p>Playback is generated live with the Web Audio API — a sine oscillator gated by an envelope,
+    <p>Playback is generated live with the Web Audio API – a sine oscillator gated by an envelope,
     with no sound files involved. Speed is set in words per minute using the standard reference word
     "PARIS", which is exactly 50 units long, so <span class="mono">dot = 1.2 ÷ wpm</span> seconds.
     Real operators comfortably read 20–30 wpm.</p>`,
@@ -253,12 +253,12 @@ gap between words   = 7 units</code>
       qs('#morse-counts', root).textContent =
         `${letters} character${letters === 1 ? '' : 's'} · ${code ? code.split(' / ').length : 0} word${code && code.split(' / ').length === 1 ? '' : 's'}`;
 
-      ctx.setResult(code || '—',
+      ctx.setResult(code || '–',
         text ? `Encoded from <span class="mono">${escapeHTML(text.slice(0, 60))}${text.length > 60 ? '…' : ''}</span>` : '',
         { copy: code });
 
       note.innerHTML = unknown.length
-        ? `<div class="alert alert-warning"><i class="fa-solid fa-triangle-exclamation"></i><span>Morse has no code for ${unknown.map((c) => `<span class="mono">${escapeHTML(c)}</span>`).join(' ')} — ${unknown.length === 1 ? 'it was' : 'they were'} skipped.</span></div>`
+        ? `<div class="alert alert-warning"><i class="fa-solid fa-triangle-exclamation"></i><span>Morse has no code for ${unknown.map((c) => `<span class="mono">${escapeHTML(c)}</span>`).join(' ')} – ${unknown.length === 1 ? 'it was' : 'they were'} skipped.</span></div>`
         : '';
       silent = false;
     };
@@ -271,13 +271,13 @@ gap between words   = 7 units</code>
         const { text, bad } = morseToText(field.value);
         silent = true;
         plain.value = text;
-        ctx.setResult(text || '—',
+        ctx.setResult(text || '–',
           text ? `Decoded from <span class="mono">${escapeHTML(field.value.trim().slice(0, 60))}${field.value.trim().length > 60 ? '…' : ''}</span>` : '',
           { copy: text });
         const letters = text.replace(/\s+/g, '').length;
         qs('#morse-counts', root).textContent = `${letters} character${letters === 1 ? '' : 's'} decoded`;
         note.innerHTML = bad.length
-          ? `<div class="alert alert-warning"><i class="fa-solid fa-triangle-exclamation"></i><span>Not valid Morse: ${bad.slice(0, 6).map((t) => `<span class="mono">${escapeHTML(t)}</span>`).join(' ')} — check the spacing (one space between letters, <span class="mono">/</span> between words).</span></div>`
+          ? `<div class="alert alert-warning"><i class="fa-solid fa-triangle-exclamation"></i><span>Not valid Morse: ${bad.slice(0, 6).map((t) => `<span class="mono">${escapeHTML(t)}</span>`).join(' ')} – check the spacing (one space between letters, <span class="mono">/</span> between words).</span></div>`
           : '';
         silent = false;
       }
@@ -288,7 +288,7 @@ gap between words   = 7 units</code>
       const { text } = morseToText(morse.value);
       if (!text) { toast('Nothing to swap yet', 'fa-solid fa-circle-info'); return; }
       paint(text, null);
-      toast('Swapped — decoded Morse is now the text', 'fa-solid fa-right-left');
+      toast('Swapped – decoded Morse is now the text', 'fa-solid fa-right-left');
     });
 
     on(root, 'click', '[data-sample]', (event, chip) => {
