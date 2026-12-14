@@ -38,14 +38,14 @@ export default {
     Euclidean algorithm, which is over two thousand years old and still unbeaten for speed.</p>
     <code class="formula">gcd(a, b): while b ≠ 0 → (a, b) = (b, a mod b); answer is a
 lcm(a, b) = |a × b| / gcd(a, b)
-For a list: fold pairwise — gcd(a, b, c) = gcd(gcd(a, b), c)</code>
+For a list: fold pairwise – gcd(a, b, c) = gcd(gcd(a, b), c)</code>
     <h4>Why the remainder trick works</h4>
     <p>Any number dividing both a and b must also divide a − b, and therefore a mod b. Each step
     shrinks the pair without changing their common divisors, so the process must terminate at the
     answer. gcd(48, 18) → gcd(18, 12) → gcd(12, 6) → gcd(6, 0) = 6.</p>
     <h4>Where you actually use them</h4>
     <p>GCF simplifies fractions (divide top and bottom by it) and splits things into equal groups.
-    LCM finds common denominators and answers "when do these two cycles line up again?" — buses
+    LCM finds common denominators and answers "when do these two cycles line up again?" – buses
     every 12 and 18 minutes coincide every 36 minutes.</p>`,
 
   body: () => `
@@ -86,7 +86,7 @@ For a list: fold pairwise — gcd(a, b, c) = gcd(gcd(a, b), c)</code>
         ['LCM', fmt(l)],
         ['Numbers', values.length],
         ['Product', fmt(values.reduce((a, b) => a * b, 1))],
-        ['Coprime?', g === 1 ? 'Yes — no shared factor' : 'No'],
+        ['Coprime?', g === 1 ? 'Yes – no shared factor' : 'No'],
         ['Common divisors', common.length <= 12 ? common.join(', ') : `${common.slice(0, 12).join(', ')} …`]
       ].map(([l2, v]) => `<div class="stat"><div class="stat-label">${l2}</div><div class="stat-value">${v}</div></div>`).join('');
 
@@ -95,8 +95,8 @@ For a list: fold pairwise — gcd(a, b, c) = gcd(gcd(a, b), c)</code>
           <thead><tr><th>Number</th><th>Prime factorisation</th><th>Divisors</th></tr></thead>
           <tbody>${values.map((v) => `
             <tr><td class="num">${fmt(v)}</td><td class="num mono">${factorString(v)}</td><td class="num">${divisors(v).length}</td></tr>`).join('')}
-            <tr><td><strong>GCF</strong></td><td class="num mono">${factorString(g)}</td><td class="num">—</td></tr>
-            <tr><td><strong>LCM</strong></td><td class="num mono">${factorString(l)}</td><td class="num">—</td></tr>
+            <tr><td><strong>GCF</strong></td><td class="num mono">${factorString(g)}</td><td class="num">–</td></tr>
+            <tr><td><strong>LCM</strong></td><td class="num mono">${factorString(l)}</td><td class="num">–</td></tr>
           </tbody></table></div>`;
     };
     ctx.live(calc, { debounceMs: 150 });
