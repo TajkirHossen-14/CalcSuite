@@ -24,11 +24,11 @@ Hamwi (1964)     men 48.0 kg + 2.70 kg/inch    women 45.5 kg + 2.20 kg/inch</cod
     <h4>Where they came from</h4>
     <p>Devine's equation was invented to calculate drug doses, not to describe beauty or health, and
     the others are refinements fitted to different population data. That is why they disagree by
-    several kilograms — there is no single "ideal" weight, only a plausible band.</p>
+    several kilograms – there is no single "ideal" weight, only a plausible band.</p>
     <h4>Frame size</h4>
     <p>Skeletal build shifts the target by roughly ±10%: subtract 10% for a small frame, add 10% for
-    a large one. The classic wrist test — measure your wrist circumference and compare it to your
-    height — is what the optional adjustment below approximates.</p>
+    a large one. The classic wrist test – measure your wrist circumference and compare it to your
+    height – is what the optional adjustment below approximates.</p>
     <h4>The healthier comparison</h4>
     <p>The BMI-based range (18.5–24.9 × height²) is a wider and more defensible target than any
     single formula, so it is shown alongside. If your weight sits inside that band, you are within
@@ -82,8 +82,8 @@ Hamwi (1964)     men 48.0 kg + 2.70 kg/inch    women 45.5 kg + 2.20 kg/inch</cod
         ['Average', `${fmtFixed(average, 1)} kg`],
         ['In pounds', `${fmtFixed(average / 0.45359237, 1)} lb`],
         ['Healthy BMI range', `${fmtFixed(bmiMin, 1)} – ${fmtFixed(bmiMax, 1)} kg`],
-        ['Current BMI', isNumber(current) ? fmt(current / (metres * metres), 2) : '—'],
-        ['Difference to target', isNumber(current) ? `${current > average ? '−' : '+'}${fmtFixed(Math.abs(current - average), 1)} kg` : '—']
+        ['Current BMI', isNumber(current) ? fmt(current / (metres * metres), 2) : '–'],
+        ['Difference to target', isNumber(current) ? `${current > average ? '−' : '+'}${fmtFixed(Math.abs(current - average), 1)} kg` : '–']
       ].map(([l, v]) => `<div class="stat"><div class="stat-label">${l}</div><div class="stat-value">${v}</div></div>`).join('');
     };
 
