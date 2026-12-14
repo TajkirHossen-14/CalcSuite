@@ -15,7 +15,7 @@ export function renderFavorites() {
     <header class="tool-head">
       <div class="tool-head-main">
         <h1>Favorites</h1>
-        <p class="tool-desc">Pinned tools are stored in this browser via <code>localStorage</code> — no account needed.</p>
+        <p class="tool-desc">Pinned tools are stored in this browser via <code>localStorage</code> – no account needed.</p>
       </div>
     </header>
     ${favorites.length
@@ -23,7 +23,7 @@ export function renderFavorites() {
       : emptyStateHTML('No favorites yet', 'Hit the ☆ on any tool card or tool page to pin it here.', 'fa-regular fa-star')}
   `;
   wireFavStars(view);
-  document.title = 'Favorites — CalcSuite';
+  document.title = 'Favorites – CalcSuite';
   return view;
 }
 
@@ -58,7 +58,7 @@ export function renderHistory() {
   };
 
   paint();
-  document.title = 'History — CalcSuite';
+  document.title = 'History – CalcSuite';
   return view;
 }
 
@@ -97,7 +97,7 @@ export function renderAbout() {
       <kbd>g</kbd> then <kbd>h</kbd> go home · <kbd>Shift + D</kbd> toggle theme.</p>
     </section>
   `;
-  document.title = 'About — CalcSuite';
+  document.title = 'About – CalcSuite';
   return view;
 }
 
@@ -107,6 +107,6 @@ export function renderNotFound(path) {
     ${emptyStateHTML('Tool not found', `Nothing is mapped to <code>${escapeHTML(path)}</code> yet.`, 'fa-solid fa-compass')}
     <div class="text-center mt-4"><a class="btn btn-primary" href="#/">Back to all tools</a></div>
   `;
-  document.title = 'Not found — CalcSuite';
+  document.title = 'Not found – CalcSuite';
   return view;
 }
