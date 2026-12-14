@@ -39,7 +39,7 @@ percent  → fraction: p/100, then divide both parts by their GCD</code>
     which is why 0.3333333 returns 1/3 and 0.375 returns 3/8.</p>
     <h4>Repeating decimals</h4>
     <p>Long division is performed with remainder tracking: the moment a remainder repeats, the
-    digits must repeat too. The recurring block is shown in brackets — 1/7 = 0.(142857).</p>`,
+    digits must repeat too. The recurring block is shown in brackets – 1/7 = 0.(142857).</p>`,
 
   body: () => `
     <div class="grid grid-3">
@@ -63,10 +63,10 @@ percent  → fraction: p/100, then divide both parts by their GCD</code>
     </div>
     <p class="field-error" id="fd-error"></p>
     <div class="stat-grid mt-4">
-      <div class="stat"><div class="stat-label">Simplified</div><div class="stat-value" id="simplified">—</div></div>
-      <div class="stat"><div class="stat-label">Mixed number</div><div class="stat-value" id="mixed">—</div></div>
-      <div class="stat"><div class="stat-label">Reciprocal</div><div class="stat-value" id="recip">—</div></div>
-      <div class="stat"><div class="stat-label">In ppm</div><div class="stat-value" id="ppm">—</div></div>
+      <div class="stat"><div class="stat-label">Simplified</div><div class="stat-value" id="simplified">–</div></div>
+      <div class="stat"><div class="stat-label">Mixed number</div><div class="stat-value" id="mixed">–</div></div>
+      <div class="stat"><div class="stat-label">Reciprocal</div><div class="stat-value" id="recip">–</div></div>
+      <div class="stat"><div class="stat-label">In ppm</div><div class="stat-value" id="ppm">–</div></div>
     </div>`,
 
   init(root, ctx) {
@@ -85,7 +85,7 @@ percent  → fraction: p/100, then divide both parts by their GCD</code>
       el('repeat-hint').textContent = repeating.includes('(') ? `Exact: ${repeating}` : 'Terminating decimal';
       el('simplified').textContent = fraction.toString();
       el('mixed').textContent = fraction.toMixed();
-      el('recip').textContent = fraction.n === 0 ? '—' : `${fraction.d}/${Math.abs(fraction.n)}${fraction.n < 0 ? ' (−)' : ''}`;
+      el('recip').textContent = fraction.n === 0 ? '–' : `${fraction.d}/${Math.abs(fraction.n)}${fraction.n < 0 ? ' (−)' : ''}`;
       el('ppm').textContent = fmt(value * 1e6, 2);
 
       ctx.setResult(Number(value.toPrecision(12)), `<span class="mono">${fraction.toString()}</span> = <span class="mono">${Number((value * 100).toPrecision(10))}%</span> = <span class="mono">${repeating}</span>`, { copy: String(Number(value.toPrecision(12))) });
