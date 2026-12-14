@@ -8,11 +8,11 @@ import { categorySectionHTML, emptyStateHTML, wireFavStars } from './shared.js';
 const COPY = {
   calculators: {
     title: 'Calculators',
-    lead: 'Math, money, health, dates, grades and electronics — each one live, validated and explained.'
+    lead: 'Math, money, health, dates, grades and electronics – each one live, validated and explained.'
   },
   converters: {
     title: 'Converters',
-    lead: 'Unified, bidirectional converters. Pick any two units on one screen — no separate page per direction.'
+    lead: 'Unified, bidirectional converters. Pick any two units on one screen – no separate page per direction.'
   }
 };
 
@@ -62,6 +62,6 @@ export function renderCategoryIndex(group) {
   on(input, 'input', debounce(filter, 130));
 
   wireFavStars(view);
-  document.title = `${copy.title} — CalcSuite`;
+  document.title = `${copy.title} – CalcSuite`;
   return view;
 }
