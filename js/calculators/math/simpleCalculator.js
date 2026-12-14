@@ -109,8 +109,8 @@ const KEYS = [
 export default {
   resultLabel: 'Current value',
   how: `
-    <p>This calculator never calls <code>eval()</code>. Instead it keeps three pieces of state —
-    the number on screen, the number you entered before it, and the pending operator — and folds
+    <p>This calculator never calls <code>eval()</code>. Instead it keeps three pieces of state –
+    the number on screen, the number you entered before it, and the pending operator – and folds
     them together the moment a new operator or <kbd>=</kbd> arrives.</p>
     <code class="formula">operate(op) → if an operator is already pending, resolve it first
 equals()   → result = compute(previous, current, operator)</code>
@@ -134,7 +134,7 @@ equals()   → result = compute(previous, current, operator)</code>
           <button class="key ${cls}" type="button" data-type="${type}" data-value="${value}"
                   aria-label="${label === '⌫' ? 'Backspace' : label === 'AC' ? 'Clear all' : label}">${label}</button>`).join('')}
       </div>
-      <p class="field-hint text-center mt-3">Your keyboard works too — digits, <kbd>+ − * /</kbd>, <kbd>Enter</kbd>, <kbd>Backspace</kbd>, <kbd>Esc</kbd>.</p>
+      <p class="field-hint text-center mt-3">Your keyboard works too – digits, <kbd>+ − * /</kbd>, <kbd>Enter</kbd>, <kbd>Backspace</kbd>, <kbd>Esc</kbd>.</p>
     </div>`,
 
   init(root, ctx) {
