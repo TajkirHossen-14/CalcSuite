@@ -24,7 +24,7 @@ const SECTIONS = [
     items: [
       {
         q: 'What is CalcSuite?',
-        a: `<p>A single-page collection of <strong>${TOOL_COUNT_LABEL} calculators and converters</strong> —
+        a: `<p>A single-page collection of <strong>${TOOL_COUNT_LABEL} calculators and converters</strong> –
         ${calcCount} calculators and ${convCount} converters across ${CATEGORIES.length} categories.
         Everything runs in your browser, results update as you type, and there are no ads or
         pop-ups anywhere.</p>`
@@ -32,7 +32,7 @@ const SECTIONS = [
       {
         q: 'Do I need an account, or to install anything?',
         a: `<p>No. There is no sign-up, no login and no paywall. If you would like an app-style
-        icon, most browsers offer <em>Add to Home Screen</em> or <em>Install</em> — CalcSuite ships a
+        icon, most browsers offer <em>Add to Home Screen</em> or <em>Install</em> – CalcSuite ships a
         web-app manifest and a service worker, so it installs and then works offline.</p>`
       },
       {
@@ -44,7 +44,7 @@ const SECTIONS = [
       },
       {
         q: 'How do I find a tool quickly?',
-        a: `<p>Press <kbd>/</kbd> anywhere to jump into the search box, then type what you need —
+        a: `<p>Press <kbd>/</kbd> anywhere to jump into the search box, then type what you need –
         it matches names, descriptions and keywords, so "kmh", "bmi" and "hex" all land somewhere
         sensible. You can also browse
         <a href="#/calculators">all calculators</a> or <a href="#/converters">all converters</a>
@@ -53,10 +53,10 @@ const SECTIONS = [
       {
         q: 'Are there keyboard shortcuts?',
         a: `<ul>
-          <li><kbd>/</kbd> — focus the search box</li>
-          <li><kbd>Esc</kbd> — close search, or clear the current field</li>
-          <li><kbd>g</kbd> then <kbd>h</kbd> — go home</li>
-          <li><kbd>Shift</kbd> + <kbd>D</kbd> — toggle dark / light theme</li>
+          <li><kbd>/</kbd> – focus the search box</li>
+          <li><kbd>Esc</kbd> – close search, or clear the current field</li>
+          <li><kbd>g</kbd> then <kbd>h</kbd> – go home</li>
+          <li><kbd>Shift</kbd> + <kbd>D</kbd> – toggle dark / light theme</li>
         </ul>`
       }
     ]
@@ -70,7 +70,7 @@ const SECTIONS = [
         q: 'How do favorites work?',
         a: `<p>Click the ☆ on any tool card or tool page to pin it. Pinned tools collect in
         <a href="#/favorites">Favorites</a>. They live in this browser's <code>localStorage</code>,
-        so they are private to this device and survive a refresh — but they do not follow you to
+        so they are private to this device and survive a refresh – but they do not follow you to
         another browser or another computer.</p>`
       },
       {
@@ -81,7 +81,7 @@ const SECTIONS = [
       },
       {
         q: 'Can I switch between dark and light mode?',
-        a: `<p>Yes — use the theme button in the header, or press
+        a: `<p>Yes – use the theme button in the header, or press
         <kbd>Shift</kbd> + <kbd>D</kbd>. Your choice is remembered. On a first visit CalcSuite
         follows your operating system's preference.</p>`
       },
@@ -89,7 +89,7 @@ const SECTIONS = [
         q: 'Why did my favorites and history disappear?',
         a: `<p>Because they are stored per-browser, anything that clears site data will remove them:
         private / incognito windows, "clear browsing data", or a different browser or device. There
-        is no server-side copy to restore from — that is the trade-off for needing no account.</p>`
+        is no server-side copy to restore from – that is the trade-off for needing no account.</p>`
       }
     ]
   },
@@ -102,7 +102,7 @@ const SECTIONS = [
         q: 'Is anything I type sent to a server?',
         a: `<p>No. Every calculation happens in your browser with JavaScript. The one and only
         network request in the whole app is the currency converter fetching exchange rates, and that
-        request contains no personal data — just a request for the rate table.</p>`
+        request contains no personal data – just a request for the rate table.</p>`
       },
       {
         q: 'Are there trackers, analytics or ads?',
@@ -124,7 +124,7 @@ const SECTIONS = [
     items: [
       {
         q: 'How accurate are the results?',
-        a: `<p>Conversions use exact factors where an exact factor exists — one inch is defined as
+        a: `<p>Conversions use exact factors where an exact factor exists – one inch is defined as
         25.4 mm, so that conversion is exact rather than approximate. Displayed values are rounded
         for readability while the full precision is kept internally, so chained conversions do not
         accumulate rounding error.</p>`
@@ -132,14 +132,14 @@ const SECTIONS = [
       {
         q: 'Where do currency exchange rates come from?',
         a: `<p>From a free public exchange-rate API, cached locally so the tool keeps working
-        offline. Rates are reference mid-market rates published daily — they are fine for estimates,
+        offline. Rates are reference mid-market rates published daily – they are fine for estimates,
         but your bank or card issuer will apply its own spread and fees, so do not use them for
         settling an actual transaction.</p>`
       },
       {
         q: 'Which grading scale do the grade tools use?',
         a: `<p>The <a href="#/calculators/gpa">GPA Calculator</a> uses the Bangladesh / UGC 4.00
-        scale — A+ 4.00, A 3.75, A- 3.50, B+ 3.25, B 3.00, B- 2.75, C+ 2.50, C 2.25, D 2.00, F 0.00.
+        scale – A+ 4.00, A 3.75, A- 3.50, B+ 3.25, B 3.00, B- 2.75, C+ 2.50, C 2.25, D 2.00, F 0.00.
         It moves in quarter points and has no C− or D+. The
         <a href="#/calculators/grade-percentage">Grade Calculator</a> defaults to the same scale but
         also offers US letter grades (with and without plus/minus), UK honours and the US 4.0
@@ -158,13 +158,13 @@ const SECTIONS = [
         q: 'Why does a converted value look slightly off?',
         a: `<p>Usually rounding in the display. Values are shown to a sensible number of significant
         digits, so 1 ÷ 3 appears as 0.333… rather than an endless string. Some conversions are also
-        genuinely inexact by nature — a "US gallon" and an "imperial gallon" differ, and Morse code
+        genuinely inexact by nature – a "US gallon" and an "imperial gallon" differ, and Morse code
         cannot represent letter case at all, which is why that tool tells you what it dropped.</p>`
       },
       {
         q: 'Can I use the cipher tool to protect something private?',
         a: `<p><strong>No.</strong> The <a href="#/converters/cipher">Text ⟷ Cipher</a> tool
-        implements <em>classical</em> ciphers — Caesar, ROT13, Atbash, Vigenère and A1Z26 — and none
+        implements <em>classical</em> ciphers – Caesar, ROT13, Atbash, Vigenère and A1Z26 – and none
         of them offers real security. They are for puzzles, escape rooms, geocaching, CTF challenges
         and learning how cryptography began. The tool even ships a solver that breaks a Caesar shift
         without the key by ranking all 26 shifts against English letter frequencies, which shows the
@@ -181,13 +181,13 @@ const SECTIONS = [
       {
         q: 'What is CalcSuite built with?',
         a: `<p>Semantic HTML5, CSS custom properties with Flexbox and Grid, and vanilla ES6+
-        JavaScript — no frameworks, no bundler and no build step. Routing is a small hash router, each
+        JavaScript – no frameworks, no bundler and no build step. Routing is a small hash router, each
         tool is its own ES module loaded on demand with dynamic <code>import()</code>, and state lives
         in <code>localStorage</code>. See <a href="#/about">About</a> for more.</p>`
       },
       {
         q: 'Does it work on phones?',
-        a: `<p>Yes — the layout is mobile-first and every tool is usable on a small screen. On narrow
+        a: `<p>Yes – the layout is mobile-first and every tool is usable on a small screen. On narrow
         widths the navigation collapses into a menu with search at the top, and side-by-side
         converter fields stack vertically with the swap button between them.</p>`
       },
@@ -310,6 +310,6 @@ export function renderFAQ() {
     setToggleLabel(!expanded);
   });
 
-  document.title = 'FAQ — CalcSuite';
+  document.title = 'FAQ – CalcSuite';
   return view;
 }
