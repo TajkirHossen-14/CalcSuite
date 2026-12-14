@@ -54,7 +54,7 @@ export function renderToolPage(mod, meta) {
     <section class="result-panel" id="tool-result" aria-live="polite">
       <div class="result-main">
         <span class="result-label">${escapeHTML(mod.resultLabel || 'Result')}</span>
-        <output class="result-value" id="result-value">—</output>
+        <output class="result-value" id="result-value">–</output>
         <p class="result-sub" id="result-sub"></p>
       </div>
       <button class="btn btn-primary js-copy-result" type="button">
@@ -109,7 +109,7 @@ export function renderToolPage(mod, meta) {
   const copyBtn = qs('.js-copy-result', view);
 
   const recordHistory = debounce((expression, result) => {
-    if (!result || result === '—') return;
+    if (!result || result === '–') return;
     pushHistory({ toolId: meta.id, group: meta.group, tool: meta.name, path: meta.path, expression, result });
   }, 1400);
 
@@ -120,7 +120,7 @@ export function renderToolPage(mod, meta) {
     /** Set the headline result (+ optional sub-line). Handles animation, copy target and history. */
     setResult(value, sub = '', { copy = null, record = true } = {}) {
       if (!resultValue) return;
-      const text = value === null || value === undefined || value === '' ? '—' : String(value);
+      const text = value === null || value === undefined || value === '' ? '–' : String(value);
       resultValue.textContent = text;
       resultValue.classList.remove('is-updated');
       void resultValue.offsetWidth; // restart the animation
@@ -132,11 +132,11 @@ export function renderToolPage(mod, meta) {
     /** Show an inline error in the result slot without recording history. */
     setError(message) {
       if (!resultValue) return;
-      resultValue.textContent = '—';
+      resultValue.textContent = '–';
       if (resultSub) resultSub.innerHTML = `<span style="color:var(--danger)"><i class="fa-solid fa-circle-exclamation"></i> ${escapeHTML(message)}</span>`;
     },
     clearResult() {
-      if (resultValue) resultValue.textContent = '—';
+      if (resultValue) resultValue.textContent = '–';
       if (resultSub) resultSub.innerHTML = '';
     },
     qs: (sel) => qs(sel, root),
@@ -167,6 +167,6 @@ export function renderToolPage(mod, meta) {
   const cleanup = mod.init ? mod.init(root, ctx) : null;
   if (typeof cleanup === 'function') view.__cleanup = cleanup;
 
-  document.title = `${meta.name} — CalcSuite`;
+  document.title = `${meta.name} – CalcSuite`;
   return view;
 }
