@@ -57,19 +57,19 @@
 
 ## ✨ Key Features
 
-- ⚡ **Live Calculations** — Results update instantly as you type, no "Calculate" button needed
-- 🔄 **Unified Bidirectional Tools** — Dropdown selectors + a swap (⇄) button handle every conversion direction
-- 🌗 **Dark / Light Mode** — Toggle with your preference saved via `localStorage`
-- 📱 **Fully Responsive** — Mobile-first design that scales cleanly to desktop
-- 🔍 **Live Search** — Instantly filter every tool from the home page as you type
-- 📋 **Copy-to-clipboard** — One-click copy on every result, powered by the Clipboard API
-- 🧭 **Client-side Routing** — Smooth SPA feel via a lightweight hash-based router, with zero page reloads
-- 💾 **Persistent History & Favorites** — Pin your go-to tools and revisit past calculations
-- 🌍 **Live Currency Rates** — Real exchange-rate data via `fetch` + `async/await`
-- 🧠 **Originally-written Explanations** — Every tool includes a short breakdown of the formula/logic behind it
-- ❓ **Built-in FAQ** — 21 questions in 5 sections at `#/faq`, with a live filter and expand/collapse all
-- ⌨️ **Keyboard Shortcuts** — `/` to search, `Esc` to close, `Shift + D` to flip the theme, and `g` then `h`/`c`/`v`/`f`/`y` to jump to Home / Calculators / Converters / Favorites / History
-- 📦 **Installable PWA** — A cache-first service worker means CalcSuite works fully offline after the first visit
+- ⚡ **Live Calculations** – Results update instantly as you type, no "Calculate" button needed
+- 🔄 **Unified Bidirectional Tools** – Dropdown selectors + a swap (⇄) button handle every conversion direction
+- 🌗 **Dark / Light Mode** – Toggle with your preference saved via `localStorage`
+- 📱 **Fully Responsive** – Mobile-first design that scales cleanly to desktop
+- 🔍 **Live Search** – Instantly filter every tool from the home page as you type
+- 📋 **Copy-to-clipboard** – One-click copy on every result, powered by the Clipboard API
+- 🧭 **Client-side Routing** – Smooth SPA feel via a lightweight hash-based router, with zero page reloads
+- 💾 **Persistent History & Favorites** – Pin your go-to tools and revisit past calculations
+- 🌍 **Live Currency Rates** – Real exchange-rate data via `fetch` + `async/await`
+- 🧠 **Originally-written Explanations** – Every tool includes a short breakdown of the formula/logic behind it
+- ❓ **Built-in FAQ** – 21 questions in 5 sections at `#/faq`, with a live filter and expand/collapse all
+- ⌨️ **Keyboard Shortcuts** – `/` to search, `Esc` to close, `Shift + D` to flip the theme, and `g` then `h`/`c`/`v`/`f`/`y` to jump to Home / Calculators / Converters / Favorites / History
+- 📦 **Installable PWA** – A cache-first service worker means CalcSuite works fully offline after the first visit
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=6591ee&height=2&section=header"/>
 
@@ -78,11 +78,11 @@
 | Layer | Technology |
 |---|---|
 | **Structure** | Semantic HTML5 |
-| **Styling** | CSS3 — custom properties for theming, Flexbox & Grid for layout |
-| **Logic** | Vanilla JavaScript (ES6+) — Classes, Modules, Closures |
+| **Styling** | CSS3 – custom properties for theming, Flexbox & Grid for layout |
+| **Logic** | Vanilla JavaScript (ES6+) – Classes, Modules, Closures |
 | **Persistence** | `localStorage` (theme, history, favorites) |
 | **Live Data** | `fetch` + `async/await` for currency exchange rates |
-| **Audio** | Web Audio API — live Morse code playback, no sound files |
+| **Audio** | Web Audio API – live Morse code playback, no sound files |
 | **Offline** | Service worker + web-app manifest (installable PWA) |
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=6591ee&height=2&section=header"/>
@@ -321,6 +321,7 @@ CalcSuite/
 │
 ├── Assets/
 │   ├── Banner/
+│   ├── Logo/
 │   └── Favicon/
 │
 └── README.md
@@ -330,29 +331,29 @@ CalcSuite/
 
 ## 🧠 Advanced JS Concepts Showcased
 
-- 🧱 **ES6+ Classes** — Each tool encapsulates its own state and logic
-- 📦 **ES Modules** — One `import`/`export` module per tool, dynamically loaded per route
-- 🔁 **Closures & higher-order functions** — Reusable calculation logic (e.g. the generic `UnitConverter` class powers 6+ different converters)
-- 🎯 **Event delegation** — Powers the router and dynamic tool switching
-- ⏳ **Debouncing** — Smooth, efficient live-input calculations
-- 🌐 **Async/Await + Fetch API** — Real-time currency exchange rates
-- 💾 **LocalStorage** — Theme, history, and favorites persistence
-- 📋 **Clipboard API** — One-click "copy result" on every tool
-- ✅ **Inline form validation** — Clear, immediate feedback on invalid input
-- 🔢 **BigInt** — Arbitrary-precision radix arithmetic in the Base tools
-- 🔐 **`crypto.getRandomValues`** — The Random Number generator's cryptographic mode
-- 🔊 **Web Audio API** — Morse playback synthesised live from an oscillator + gain envelope
-- 🧹 **Lifecycle cleanup** — Tools with timers or audio return a teardown function the router calls on navigation away, so nothing leaks
-- ⚙️ **Service Worker** — Cache-first app shell with lazy per-route caching for offline use
+- 🧱 **ES6+ Classes** – Each tool encapsulates its own state and logic
+- 📦 **ES Modules** – One `import`/`export` module per tool, dynamically loaded per route
+- 🔁 **Closures & higher-order functions** – Reusable calculation logic (e.g. the generic `UnitConverter` class powers 6+ different converters)
+- 🎯 **Event delegation** – Powers the router and dynamic tool switching
+- ⏳ **Debouncing** – Smooth, efficient live-input calculations
+- 🌐 **Async/Await + Fetch API** – Real-time currency exchange rates
+- 💾 **LocalStorage** – Theme, history, and favorites persistence
+- 📋 **Clipboard API** – One-click "copy result" on every tool
+- ✅ **Inline form validation** – Clear, immediate feedback on invalid input
+- 🔢 **BigInt** – Arbitrary-precision radix arithmetic in the Base tools
+- 🔐 **`crypto.getRandomValues`** – The Random Number generator's cryptographic mode
+- 🔊 **Web Audio API** – Morse playback synthesised live from an oscillator + gain envelope
+- 🧹 **Lifecycle cleanup** – Tools with timers or audio return a teardown function the router calls on navigation away, so nothing leaks
+- ⚙️ **Service Worker** – Cache-first app shell with lazy per-route caching for offline use
 
 ### 🔬 Algorithms Worth A Look
 
-- **Stern–Brocot / continued fractions** — Recovers `22/7` from `3.142857…`
-- **Euclidean GCD** — Fraction reduction and the LCM/GCF tool
-- **Chi-squared frequency analysis** — Ranks all 26 Caesar shifts to break a cipher without its key
-- **Calendar borrowing** — Leap-year-safe age arithmetic
-- **Fisher–Yates shuffle** — Unique random number sets
-- **WCAG relative luminance** — Contrast-ratio grading in the Color converter
+- **Stern–Brocot / continued fractions** – Recovers `22/7` from `3.142857…`
+- **Euclidean GCD** – Fraction reduction and the LCM/GCF tool
+- **Chi-squared frequency analysis** – Ranks all 26 Caesar shifts to break a cipher without its key
+- **Calendar borrowing** – Leap-year-safe age arithmetic
+- **Fisher–Yates shuffle** – Unique random number sets
+- **WCAG relative luminance** – Contrast-ratio grading in the Color converter
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=6591ee&height=2&section=header"/>
 
