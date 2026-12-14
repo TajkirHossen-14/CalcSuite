@@ -28,17 +28,17 @@ export default {
   resultLabel: 'Decoded text',
   how: `
     <p>Computers only ever store numbers; "text" is a convention about which number means which
-    character. This tool exposes that convention from five angles at once — edit any box and the
+    character. This tool exposes that convention from five angles at once – edit any box and the
     other four re-encode the same underlying string.</p>
     <code class="formula">'A' → codePointAt(0) → 65 → 0x41 → 0100 0001</code>
     <h4>ASCII, Unicode and UTF-8</h4>
     <p>The decimal column shows Unicode <em>code points</em> (so an emoji is one big number), while
     the binary and hex columns show UTF-8 <em>bytes</em>. For plain English text below code point
-    128 the two are identical — that's the original 7-bit ASCII range. Above it, UTF-8 spends 2–4
+    128 the two are identical – that's the original 7-bit ASCII range. Above it, UTF-8 spends 2–4
     bytes per character, which is why "é" becomes <code>C3 A9</code> rather than a single byte.</p>
     <h4>Base64</h4>
     <p>Base64 re-packs every 3 bytes into 4 printable characters so binary data can travel through
-    text-only channels (email, JSON, data URLs). It is an encoding, not encryption — anyone can
+    text-only channels (email, JSON, data URLs). It is an encoding, not encryption – anyone can
     decode it, as this page demonstrates.</p>`,
 
   body: () => `
@@ -82,7 +82,7 @@ export default {
       };
       fields.forEach((f) => { if (f.id !== sourceId) f.value = map[f.dataset.mode]; });
       qs('#counts', root).textContent = `${[...text].length} chars · ${enc.encode(text).length} bytes`;
-      ctx.setResult(text || '—', `<span class="mono">${map.hex.slice(0, 90)}${map.hex.length > 90 ? '…' : ''}</span>`, { copy: text });
+      ctx.setResult(text || '–', `<span class="mono">${map.hex.slice(0, 90)}${map.hex.length > 90 ? '…' : ''}</span>`, { copy: text });
       silent = false;
     };
 
