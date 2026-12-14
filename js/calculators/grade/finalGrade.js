@@ -14,10 +14,10 @@ export function requiredScore({ current, target, finalWeight }) {
 }
 
 const verdict = (needed) => {
-  if (needed <= 0) return { tone: 'success', icon: 'fa-solid fa-circle-check', text: 'Already secured — even a zero on the final keeps your target.' };
+  if (needed <= 0) return { tone: 'success', icon: 'fa-solid fa-circle-check', text: 'Already secured – even a zero on the final keeps your target.' };
   if (needed <= 50) return { tone: 'success', icon: 'fa-solid fa-face-smile', text: 'Very comfortable. A modest score is enough.' };
   if (needed <= 80) return { tone: 'info', icon: 'fa-solid fa-book-open', text: 'Realistic with steady revision.' };
-  if (needed <= 100) return { tone: 'warning', icon: 'fa-solid fa-triangle-exclamation', text: 'Tight — you need close to a perfect paper.' };
+  if (needed <= 100) return { tone: 'warning', icon: 'fa-solid fa-triangle-exclamation', text: 'Tight – you need close to a perfect paper.' };
   return { tone: 'danger', icon: 'fa-solid fa-circle-xmark', text: 'Not reachable with this final alone. Ask about extra credit or aim at the next grade down.' };
 };
 
@@ -31,7 +31,7 @@ export default {
     <p>You know the course grade you want, so rearrange for the only unknown:</p>
     <code class="formula">final = ( target − current × (1 − w) ) ÷ w</code>
     <h4>Reading the answer</h4>
-    <p>A negative result means the target is already locked in — you could skip the exam entirely
+    <p>A negative result means the target is already locked in – you could skip the exam entirely
     and still make it. A result above 100 means the target is arithmetically out of reach: the
     remaining weight simply cannot carry that many points, so the honest move is to re-target one
     grade lower and see what that requires instead. The table below does exactly that for every
