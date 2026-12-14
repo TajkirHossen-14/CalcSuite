@@ -1,11 +1,11 @@
 /**
- * sw.js — cache-first service worker so CalcSuite is installable and works offline.
+ * sw.js – cache-first service worker so CalcSuite is installable and works offline.
  * Tool modules are cached lazily the first time each route is visited.
  */
 // Bump this whenever a shell file changes. The activate handler deletes every
 // cache that is not the current name, which is what forces an already-installed
 // copy to pick up a new logo or stylesheet instead of serving the old one.
-const CACHE = 'calcsuite-v2';
+const CACHE = 'calcsuite-v4';
 const SHELL = [
   './',
   './index.html',
@@ -17,8 +17,15 @@ const SHELL = [
   './js/main.js',
   './js/router.js',
   './js/tools.js',
+  './Assets/Favicon/favicon.ico',
   './Assets/Favicon/favicon.svg',
-  './Assets/Favicon/icon-maskable.svg'
+  './Assets/Favicon/favicon-96x96.png',
+  './Assets/Favicon/apple-touch-icon.png',
+  './Assets/Favicon/icon-192x192.png',
+  './Assets/Favicon/icon-512x512.png',
+  './Assets/Favicon/web-app-manifest-192x192.png',
+  './Assets/Favicon/web-app-manifest-512x512.png',
+  './Assets/Logo/CalcSuite_Logo_256.png'
 ];
 
 self.addEventListener('install', (event) => {
@@ -38,7 +45,7 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
 
-  // Never cache exchange-rate responses — the app caches those in localStorage itself.
+  // Never cache exchange-rate responses – the app caches those in localStorage itself.
   if (url.hostname.includes('exchangerate') || url.hostname.includes('frankfurter')) {
     event.respondWith(fetch(request).catch(() => new Response('{}', { headers: { 'Content-Type': 'application/json' } })));
     return;
