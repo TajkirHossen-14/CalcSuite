@@ -35,7 +35,7 @@ export function solveWheel(known) {
 export default {
   resultLabel: 'Power wheel',
   how: `
-    <p>Four quantities — power, voltage, current and resistance — are linked by two independent
+    <p>Four quantities – power, voltage, current and resistance – are linked by two independent
     equations, Ohm's law and the power law. Two independent equations pin down two unknowns, which
     is why <strong>any two knowns are always enough</strong>.</p>
     <code class="formula">P = V·I     P = I²·R     P = V²/R
@@ -45,7 +45,7 @@ R = V/I     R = V²/P     R = P/I²</code>
     <p>Those twelve expressions are the classic "power wheel" printed on engineering pocket cards.
     They are not twelve separate facts: each is an algebraic rearrangement of the same two rules.</p>
     <h4>The one asymmetry</h4>
-    <p>Knowing power and resistance requires a square root, which loses the sign — the maths cannot
+    <p>Knowing power and resistance requires a square root, which loses the sign – the maths cannot
     tell whether the current flows one way or the other, only its magnitude. Every other pair is a
     plain multiplication or division.</p>
     <h4>Practical use</h4>
@@ -54,13 +54,13 @@ R = V/I     R = V²/P     R = P/I²</code>
     the other two appear, along with the running cost of leaving it on.</p>`,
 
   body: () => `
-    <p class="field-hint mb-3">Fill in exactly two boxes — the remaining two are calculated.</p>
+    <p class="field-hint mb-3">Fill in exactly two boxes – the remaining two are calculated.</p>
     <div class="grid grid-4">
       ${Object.entries(LABELS).map(([k, label]) => `
         <div class="field">
           <label for="w-${k}">${label}</label>
           <input type="number" id="w-${k}" class="wheel-input" data-key="${k}" step="any"
-                 value="${DEFAULTS[k]}" placeholder="—">
+                 value="${DEFAULTS[k]}" placeholder="–">
         </div>`).join('')}
     </div>
     <div class="row mt-3">
@@ -97,7 +97,7 @@ R = V/I     R = V²/P     R = P/I²</code>
         return ctx.setError('Enter any two values');
       }
       if (count > 2) {
-        note.innerHTML = '<div class="alert alert-info"><i class="fa-solid fa-circle-info"></i><span>More than two values entered — the first two in P, V, I, R order are used and the rest are recalculated.</span></div>';
+        note.innerHTML = '<div class="alert alert-info"><i class="fa-solid fa-circle-info"></i><span>More than two values entered – the first two in P, V, I, R order are used and the rest are recalculated.</span></div>';
       } else {
         note.innerHTML = '';
       }
@@ -108,7 +108,7 @@ R = V/I     R = V²/P     R = P/I²</code>
       order.forEach((k) => { pair[k] = known[k]; });
 
       const solved = solveWheel(pair);
-      if (!solved) return ctx.setError('That combination cannot be solved — check for zeros or negative values');
+      if (!solved) return ctx.setError('That combination cannot be solved – check for zeros or negative values');
 
       const { p, v, i, r, used } = solved;
       if (![p, v, i, r].every(Number.isFinite)) return ctx.setError('That combination produced an undefined result');
