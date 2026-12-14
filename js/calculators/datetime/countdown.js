@@ -38,7 +38,7 @@ export default {
     <p>The countdown is a single subtraction repeated once a second:</p>
     <code class="formula">remaining = target − Date.now()</code>
     <p>The millisecond result is then divided down into days, hours, minutes and seconds. Nothing is
-    stored on a server — the target is kept in your browser's local storage, so reloading the page
+    stored on a server – the target is kept in your browser's local storage, so reloading the page
     or coming back tomorrow resumes the same countdown.</p>
     <h4>Why the timer is cleaned up</h4>
     <p>A ticking clock needs <code>setInterval</code>, and an interval keeps running even after its
@@ -106,7 +106,7 @@ export default {
       ctx.setResult(clock,
         past
           ? `${name || 'That moment'} passed <strong>${fmt(days)}</strong> day${days === 1 ? '' : 's'} ago`
-          : `until ${name ? `<strong>${name}</strong> — ` : ''}${target.toLocaleString(undefined, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' })}`,
+          : `until ${name ? `<strong>${name}</strong> – ` : ''}${target.toLocaleString(undefined, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' })}`,
         { copy: clock, record: false });
 
       qs('#cd-stats', root).innerHTML = [
@@ -118,7 +118,7 @@ export default {
 
       if (past && !reached) {
         reached = true;
-        qs('#cd-note', root).innerHTML = '<div class="alert alert-success"><i class="fa-solid fa-flag-checkered"></i><span>This moment has already arrived — the timer is now counting up.</span></div>';
+        qs('#cd-note', root).innerHTML = '<div class="alert alert-success"><i class="fa-solid fa-flag-checkered"></i><span>This moment has already arrived – the timer is now counting up.</span></div>';
       } else if (!past) {
         reached = false;
         qs('#cd-note', root).innerHTML = totalSeconds < 60
