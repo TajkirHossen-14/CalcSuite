@@ -1,5 +1,5 @@
 {
-  "name": "CalcSuite — Calculators & Converters",
+  "name": "CalcSuite – Calculators & Converters",
   "short_name": "CalcSuite",
   "description": "Every calculator and converter you need, in one modern place. 50+ unified, live tools that work offline.",
   "start_url": "./index.html#/",
@@ -11,16 +11,34 @@
   "categories": ["utilities", "productivity", "education"],
   "icons": [
     {
+      "src": "Assets/Favicon/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "Assets/Favicon/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "Assets/Favicon/web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "Assets/Favicon/web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
       "src": "Assets/Favicon/favicon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
-    },
-    {
-      "src": "Assets/Favicon/icon-maskable.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "maskable"
     }
   ],
   "shortcuts": [
