@@ -43,7 +43,7 @@ const rowHTML = (name = '', credits = 3, grade = TOP) => `
         ${SCALE.map(([label, points]) => `<option value="${points}"${points === snap(grade) ? ' selected' : ''}>${label} (${points.toFixed(2)})</option>`).join('')}
       </select>
     </td>
-    <td class="num c-points">—</td>
+    <td class="num c-points">–</td>
     <td><button class="icon-btn js-remove" type="button" title="Remove course"><i class="fa-solid fa-xmark"></i></button></td>
   </tr>`;
 
@@ -56,7 +56,7 @@ export default {
 GPA = Σ(quality points) / Σ(credit hours)</code>
     <h4>Worked example</h4>
     <p>An A+ (4.00) in a 4-credit course and a C (2.25) in a 2-credit course give
-    (4×4.00 + 2×2.25) ÷ (4 + 2) = 20.5 ÷ 6 = <strong>3.42</strong> — not 3.13, which is what a plain
+    (4×4.00 + 2×2.25) ÷ (4 + 2) = 20.5 ÷ 6 = <strong>3.42</strong> – not 3.13, which is what a plain
     average of the two grades would wrongly suggest.</p>
     <h4>The grading scale used here</h4>
     <p>This tool uses the 4.00 scale that moves in quarter-point steps, standard at Bangladeshi
@@ -70,7 +70,7 @@ GPA = Σ(quality points) / Σ(credit hours)</code>
         </tbody>
       </table>
     </div>
-    <p>Scales differ between institutions — some award 4.30 for an A+, and weighted high-school
+    <p>Scales differ between institutions – some award 4.30 for an A+, and weighted high-school
     scales push honours courses to 5.00. Check your registrar's table before quoting a number
     officially.</p>
     <h4>Prior credits</h4>
