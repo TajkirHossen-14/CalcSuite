@@ -4,11 +4,11 @@ import { fmt, fmtFixed } from '../../utils/format.js';
 import { isNumber } from '../../utils/validators.js';
 
 const ACTIVITY = [
-  ['1.2', 'Sedentary — desk job, little exercise'],
-  ['1.375', 'Lightly active — 1–3 sessions a week'],
-  ['1.55', 'Moderately active — 3–5 sessions a week'],
-  ['1.725', 'Very active — 6–7 sessions a week'],
-  ['1.9', 'Extra active — physical job or twice-daily training']
+  ['1.2', 'Sedentary – desk job, little exercise'],
+  ['1.375', 'Lightly active – 1–3 sessions a week'],
+  ['1.55', 'Moderately active – 3–5 sessions a week'],
+  ['1.725', 'Very active – 6–7 sessions a week'],
+  ['1.9', 'Extra active – physical job or twice-daily training']
 ];
 
 export const mifflin = (kg, cm, age, male) => 10 * kg + 6.25 * cm - 5 * age + (male ? 5 : -161);
@@ -20,7 +20,7 @@ export const katch = (kg, bodyFat) => 370 + 21.6 * (kg * (1 - bodyFat / 100));
 export default {
   resultLabel: 'Daily calories (TDEE)',
   how: `
-    <p>Basal metabolic rate is the energy your body burns doing nothing at all — breathing,
+    <p>Basal metabolic rate is the energy your body burns doing nothing at all – breathing,
     circulation, brain activity, keeping warm. It is typically 60–70% of everything you spend in a day.</p>
     <code class="formula">Mifflin–St Jeor (the current standard)
   men    BMR = 10·kg + 6.25·cm − 5·age + 5
@@ -31,7 +31,7 @@ TDEE = BMR × activity multiplier</code>
     <p>Mifflin–St Jeor (1990) is used by default because it predicts measured rates more accurately
     than the older Harris–Benedict equation for modern populations. Both are shown for comparison.
     If you know your body-fat percentage, the Katch–McArdle formula is usually the most accurate of
-    all, because it works from lean mass rather than total weight — muscle burns energy at rest,
+    all, because it works from lean mass rather than total weight – muscle burns energy at rest,
     fat barely does.</p>
     <h4>Activity multipliers are estimates</h4>
     <p>The 1.2–1.9 scale is a coarse approximation and individual variation is large. Treat the TDEE
@@ -57,7 +57,7 @@ TDEE = BMR × activity multiplier</code>
         <select id="activity">${ACTIVITY.map(([v, l], i) => `<option value="${v}"${i === 2 ? ' selected' : ''}>${l}</option>`).join('')}</select>
       </div>
       <div class="field">
-        <label for="bodyfat">Body fat % (optional — enables Katch–McArdle)</label>
+        <label for="bodyfat">Body fat % (optional – enables Katch–McArdle)</label>
         <input type="number" id="bodyfat" min="3" max="60" step="any" placeholder="e.g. 18">
       </div>
     </div>
