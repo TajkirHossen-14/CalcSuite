@@ -33,6 +33,6 @@ export default unitTool({
   is why "the voltage at this wire" is only meaningful once you name a reference (usually ground).</p>
   <h4>RMS vs peak</h4>
   <p>Mains AC quoted as 230 V is the RMS value; the peak is 230 × √2 ≈ 325 V. This converter scales
-  whichever figure you type — it doesn't convert between RMS and peak, so decide which one you mean
+  whichever figure you type – it doesn't convert between RMS and peak, so decide which one you mean
   before converting.</p>`
 });
