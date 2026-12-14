@@ -33,11 +33,11 @@ export default unitTool({
     '1 byte = 8 bits',
     'Decimal prefixes step by 1,000: 1 MB = 1,000,000 B',
     'Binary prefixes step by 1,024: 1 MiB = 1,048,576 B',
-    'The gap grows with scale: 1 TB is only 0.909 TiB — about 9% "missing"'
+    'The gap grows with scale: 1 TB is only 0.909 TiB – about 9% "missing"'
   ])}
   <h4>Why your 1 TB drive shows 931 GB</h4>
   <p>Drive manufacturers sell decimal terabytes (10¹² bytes) while Windows reports binary
-  tebibytes but labels them "GB". 10¹² ÷ 1024³ = 931.3, so nothing is actually missing — the two
+  tebibytes but labels them "GB". 10¹² ÷ 1024³ = 931.3, so nothing is actually missing – the two
   systems are just counting in different bases. Both families are listed here so you can compare
   them directly.</p>
   <h4>Bits vs bytes</h4>
