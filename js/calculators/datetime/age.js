@@ -46,7 +46,7 @@ if months < 0 → borrow 12 months, years − 1</code>
     31 January is 1 month old on 28 February in a common year and the count never drifts.</p>
     <h4>Leap-day birthdays</h4>
     <p>If you were born on 29 February, JavaScript's date object rolls a non-existent 29 February
-    forward to 1 March, so your birthday is treated as 1 March in common years — the convention
+    forward to 1 March, so your birthday is treated as 1 March in common years – the convention
     used by most English-speaking jurisdictions.</p>
     <h4>Time zones</h4>
     <p>All arithmetic runs in your local time zone with the clock zeroed to midnight, so a
@@ -61,7 +61,7 @@ if months < 0 → borrow 12 months, years − 1</code>
       <div class="field">
         <label for="asof">Age at date</label>
         <input type="date" id="asof" value="${iso(new Date())}">
-        <span class="field-hint">Defaults to today — change it to age at any past or future date</span>
+        <span class="field-hint">Defaults to today – change it to age at any past or future date</span>
       </div>
     </div>
     <div class="stat-grid mt-4" id="age-stats"></div>
