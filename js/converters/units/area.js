@@ -27,7 +27,7 @@ export default unitTool({
     { label: 'ft² → m²', from: 'ft2', to: 'm2', value: 1500 }
   ],
   how: `${factorHow('area', 'square metres', [
-    '1 ft² = 0.3048² = 0.09290304 m² — area factors are the square of the length factors',
+    '1 ft² = 0.3048² = 0.09290304 m² – area factors are the square of the length factors',
     '1 acre = 4,840 yd² = 4,046.856 m² (roughly a football pitch minus the end zones)',
     '1 hectare = 10,000 m² = 2.471 acres',
     '1 square mile = 640 acres = 2.59 km²'
