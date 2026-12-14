@@ -17,18 +17,18 @@ each  = total ÷ people</code>
     <h4>Tip before or after tax?</h4>
     <p>Conventions differ. In much of the United States the polite default is to tip on the
     pre-tax subtotal, because sales tax is not part of the service. The toggle below lets you strip
-    a tax percentage out of the bill first, so the tip is calculated on the food and drink alone —
+    a tax percentage out of the bill first, so the tip is calculated on the food and drink alone –
     the total still includes the tax, of course.</p>
     <h4>Rounding</h4>
     <p>Three rounding modes are offered. Rounding the <em>total</em> is what most people actually do
-    at the table: you decide what to hand over, and the tip absorbs the difference — so the
+    at the table: you decide what to hand over, and the tip absorbs the difference – so the
     effective tip percentage shown will drift from the one you asked for. Rounding the
     <em>per-person</em> share makes splitting painless and guarantees the group covers the bill,
     with a small surplus.</p>
     <h4>Custom rates</h4>
     <p>Local norms vary enormously: roughly 15–20% in the US and Canada, 5–10% in much of Europe,
     and nothing at all in Japan, where tipping can cause offence. The preset buttons are a starting
-    point, not advice — type any rate you like.</p>`,
+    point, not advice – type any rate you like.</p>`,
 
   body: () => `
     <div class="grid grid-3">
@@ -46,7 +46,7 @@ each  = total ÷ people</code>
       <div class="field">
         <label for="rounding">Rounding</label>
         <select id="rounding">
-          <option value="none">No rounding — exact amounts</option>
+          <option value="none">No rounding – exact amounts</option>
           <option value="total">Round the total up</option>
           <option value="each">Round each person's share up</option>
         </select>
