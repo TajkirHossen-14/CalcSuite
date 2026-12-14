@@ -44,7 +44,7 @@ P = principal, i = annual rate ÷ 12 ÷ 100, n = number of monthly payments</cod
     schedule then simply runs until the balance reaches zero, and the summary shows how many months
     and how much interest you saved.</p>
     <h4>Zero-interest case</h4>
-    <p>At 0% the formula divides by zero, so the tool falls back to <code>P / n</code> — the honest
+    <p>At 0% the formula divides by zero, so the tool falls back to <code>P / n</code> – the honest
     answer for an interest-free plan.</p>`,
 
   body: () => `
@@ -95,8 +95,8 @@ P = principal, i = annual rate ÷ 12 ÷ 100, n = number of monthly payments</cod
         ['Interest as % of loan', `${fmt((plan.totalInterest / P) * 100, 2)}%`],
         ['Payments made', `${plan.months} months`],
         ['Payoff time', `${Math.floor(plan.months / 12)}y ${plan.months % 12}m`],
-        ['Interest saved by extra', extra ? fmtFixed(baseline.totalInterest - plan.totalInterest, 2) : '—'],
-        ['Months saved', extra ? `${baseline.months - plan.months}` : '—'],
+        ['Interest saved by extra', extra ? fmtFixed(baseline.totalInterest - plan.totalInterest, 2) : '–'],
+        ['Months saved', extra ? `${baseline.months - plan.months}` : '–'],
         ['First month interest', fmtFixed(plan.rows[0] ? plan.rows[0].interest : 0, 2)],
         ['First month principal', fmtFixed(plan.rows[0] ? plan.rows[0].principal : 0, 2)]
       ].map(([l, v]) => `<div class="stat"><div class="stat-label">${l}</div><div class="stat-value">${v}</div></div>`).join('');
