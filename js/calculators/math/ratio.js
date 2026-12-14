@@ -24,10 +24,10 @@ proportion : a : b = c : x   →   x = b × c / a   (cross-multiply)
 split      : one part = total / (a + b)</code>
     <h4>Decimal terms</h4>
     <p>If either term has a decimal point, both are multiplied by ten until they are whole numbers
-    before the GCD reduction runs — so 2.5 : 10 becomes 25 : 100 and then 1 : 4.</p>
+    before the GCD reduction runs – so 2.5 : 10 becomes 25 : 100 and then 1 : 4.</p>
     <h4>Parts vs totals</h4>
     <p>A 3 : 2 ratio means five parts in total, so of 200 items that's 120 and 80. The split mode
-    does that for you — a classic source of mistakes when mixing paint, concrete or cocktails.</p>`,
+    does that for you – a classic source of mistakes when mixing paint, concrete or cocktails.</p>`,
 
   body: () => `
     <div class="tabs" role="tablist">
@@ -91,7 +91,7 @@ split      : one part = total / (a + b)</code>
         if (a === 0) return ctx.setError('A cannot be zero');
         const x = (b * c) / a;
         qs('#p-x', root).value = Number(x.toPrecision(12));
-        ctx.setResult(fmt(x, 8), `<span class="mono">${fmt(a)} : ${fmt(b)} = ${fmt(c)} : ${fmt(x, 8)}</span> — X = B × C ÷ A`, { copy: String(x) });
+        ctx.setResult(fmt(x, 8), `<span class="mono">${fmt(a)} : ${fmt(b)} = ${fmt(c)} : ${fmt(x, 8)}</span> – X = B × C ÷ A`, { copy: String(x) });
         tiles([['Ratio value A:B', fmt(a / b, 8)], ['Scale factor C ÷ A', fmt(c / a, 8)], ['Cross product B × C', fmt(b * c)]]);
       } else {
         const a = num(qs('#c-a', root)); const b = num(qs('#c-b', root)); const total = num(qs('#c-total', root));
