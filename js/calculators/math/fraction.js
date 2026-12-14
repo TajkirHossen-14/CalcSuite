@@ -6,12 +6,12 @@ import { fmt } from '../../utils/format.js';
 export default {
   resultLabel: 'Result',
   how: `
-    <p>Fractions are handled exactly — nothing is turned into a decimal along the way, so
+    <p>Fractions are handled exactly – nothing is turned into a decimal along the way, so
     1/3 + 1/6 returns 1/2 rather than 0.5000000000000001.</p>
     <code class="formula">a/b + c/d = (a·d + c·b) / (b·d)
 a/b − c/d = (a·d − c·b) / (b·d)
 a/b × c/d = (a·c) / (b·d)
-a/b ÷ c/d = (a·d) / (b·c)      — multiply by the reciprocal</code>
+a/b ÷ c/d = (a·d) / (b·c)      – multiply by the reciprocal</code>
     <h4>Simplifying</h4>
     <p>Every result is reduced by dividing numerator and denominator by their greatest common
     divisor, found with the Euclidean algorithm (repeatedly replace the larger number with the
@@ -75,7 +75,7 @@ a/b ÷ c/d = (a·d) / (b·c)      — multiply by the reciprocal</code>
         ['Mixed number', result.toMixed()],
         ['Decimal', fmt(result.value, 10)],
         ['Percentage', result.toPercent(4)],
-        ['Reciprocal', result.n === 0 ? '—' : `${result.d}/${Math.abs(result.n)}`],
+        ['Reciprocal', result.n === 0 ? '–' : `${result.d}/${Math.abs(result.n)}`],
         ['Common denominator', lcm(a.d, b.d)],
         ['First simplified', a.toString()],
         ['Second simplified', b.toString()],
