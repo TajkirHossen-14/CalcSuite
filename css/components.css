@@ -380,9 +380,12 @@ table.data-table { width: 100%; border-collapse: collapse; font-size: var(--fs-s
   display: grid;
   place-items: center;
   width: 100%;
-  max-width: min(520px, 52vh);
+  max-width: min(560px, 56vh);
   aspect-ratio: 1 / 1;
   justify-self: center;
+  /* Everything inside the illustration sizes from this box, so the whole
+     composition scales as one piece on smaller screens. */
+  container-type: inline-size;
 }
 .hero-halo {
   position: absolute;
@@ -407,9 +410,9 @@ table.data-table { width: 100%; border-collapse: collapse; font-size: var(--fs-s
 .calc-card {
   position: relative;
   z-index: 1;
-  width: min(78%, 330px);
-  padding: 1rem;
-  border-radius: 22px;
+  width: min(88%, 380px);
+  padding: 3.4cqw;
+  border-radius: 4.7cqw;
   border: 1.5px solid var(--border-strong);
   background: var(--surface);
   box-shadow: var(--shadow-lg);
@@ -420,18 +423,18 @@ table.data-table { width: 100%; border-collapse: collapse; font-size: var(--fs-s
   0%, 100% { transform: rotate(-6deg) translateY(0); }
   50%      { transform: rotate(-4deg) translateY(-12px); }
 }
-.calc-card-bar { display: flex; gap: .4rem; margin-bottom: .75rem; }
-.calc-card-bar span { width: 9px; height: 9px; border-radius: 50%; background: var(--surface-3); }
+.calc-card-bar { display: flex; gap: 1.37cqw; margin-bottom: 2.56cqw; }
+.calc-card-bar span { width: 1.92cqw; height: 1.92cqw; border-radius: 50%; background: var(--surface-3); }
 .calc-card-bar span:nth-child(1) { background: var(--brand-1); }
 .calc-card-bar span:nth-child(2) { background: var(--brand-2); }
 .calc-card-bar span:nth-child(3) { background: var(--brand-3); }
 
 .calc-screen {
   position: relative;
-  border-radius: 13px;
+  border-radius: 2.8cqw;
   border: 1px solid var(--border);
   background: var(--surface-3);
-  padding: .7rem .9rem;
+  padding: 2.4cqw 3.1cqw;
   text-align: right;
   overflow: hidden;
 }
@@ -447,11 +450,11 @@ table.data-table { width: 100%; border-collapse: collapse; font-size: var(--fs-s
   0%, 62% { transform: translateX(-110%); }
   88%, 100% { transform: translateX(110%); }
 }
-.calc-expr { display: block; font-family: var(--font-mono); font-size: .86rem; color: var(--text-muted); }
+.calc-expr { display: block; font-family: var(--font-mono); font-size: 2.95cqw; color: var(--text-muted); }
 .calc-result {
   display: block;
   font-family: var(--font-display);
-  font-size: 2.2rem;
+  font-size: 7.5cqw;
   line-height: 1.15;
   color: var(--primary);
   animation: result-pop 6s ease-in-out infinite;
@@ -461,15 +464,15 @@ table.data-table { width: 100%; border-collapse: collapse; font-size: var(--fs-s
   92%           { opacity: .4; transform: scale(.96); }
 }
 
-.calc-keys { display: grid; grid-template-columns: repeat(4, 1fr); gap: .4rem; margin-top: .8rem; }
+.calc-keys { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.37cqw; margin-top: 2.7cqw; }
 .calc-key {
   display: grid;
   place-items: center;
   aspect-ratio: 1.5 / 1;
-  border-radius: 10px;
+  border-radius: 2.1cqw;
   background: var(--surface-3);
   color: var(--text-muted);
-  font: 600 .86rem/1 var(--font-mono);
+  font: 600 2.95cqw/1 var(--font-mono);
   animation: key-glow 7s ease-in-out infinite;
 }
 .calc-key.is-op { color: var(--primary); background: var(--primary-soft); }
@@ -488,15 +491,15 @@ table.data-table { width: 100%; border-collapse: collapse; font-size: var(--fs-s
   z-index: 2;
   display: inline-flex;
   align-items: center;
-  gap: .4rem;
-  padding: .38rem .72rem;
+  gap: 1.37cqw;
+  padding: 1.3cqw 2.45cqw;
   border-radius: var(--r-pill);
   border: 1px solid var(--border);
   background: var(--glass);
   -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
   box-shadow: var(--shadow-md);
-  font-size: var(--fs-xs);
+  font-size: 2.56cqw;
   font-weight: 600;
   color: var(--text);
   white-space: nowrap;
@@ -518,8 +521,8 @@ table.data-table { width: 100%; border-collapse: collapse; font-size: var(--fs-s
   left: -13%;
   bottom: -6%;
   width: min(58%, 236px);
-  padding: .8rem .9rem .85rem;
-  border-radius: 16px;
+  padding: 2.7cqw 3.1cqw 2.9cqw;
+  border-radius: 3.4cqw;
   border: 1.5px solid var(--border-strong);
   background: var(--surface);
   box-shadow: var(--shadow-md);
@@ -533,47 +536,49 @@ table.data-table { width: 100%; border-collapse: collapse; font-size: var(--fs-s
 .hero-conv-head {
   display: flex;
   align-items: center;
-  gap: .35rem;
-  margin-bottom: .5rem;
-  font-size: .66rem;
+  gap: 1.2cqw;
+  margin-bottom: 1.7cqw;
+  font-size: 2.26cqw;
   font-weight: 700;
   letter-spacing: .09em;
   text-transform: uppercase;
   color: var(--text-faint);
 }
-.hero-conv-head i { color: var(--primary); font-size: .68rem; animation: conv-swap 5s ease-in-out infinite; }
+.hero-conv-head i { color: var(--primary); font-size: 2.33cqw; animation: conv-swap 5s ease-in-out infinite; }
 @keyframes conv-swap {
   0%, 68%, 100% { transform: rotate(0); }
   84%           { transform: rotate(180deg); }
 }
-.hero-conv-rows { display: grid; gap: .4rem; }
+.hero-conv-rows { display: grid; gap: 1.37cqw; }
 .hero-conv-row {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
-  gap: .5rem;
-  padding: .36rem .55rem;
-  border-radius: 8px;
+  gap: 1.7cqw;
+  padding: 1.23cqw 1.88cqw;
+  border-radius: 1.7cqw;
   background: var(--surface-2);
 }
-.hero-conv-val { font: 600 .9rem/1 var(--font-mono); color: var(--primary); }
+.hero-conv-val { font: 600 3.08cqw/1 var(--font-mono); color: var(--primary); }
 .hero-conv-row:first-child .hero-conv-val { color: var(--text-muted); }
-.hero-conv-unit { font-size: .74rem; font-weight: 600; color: var(--text-faint); }
+.hero-conv-unit { font-size: 2.53cqw; font-weight: 600; color: var(--text-faint); }
 
 @media (max-width: 900px) {
   .hero { min-height: 0; }
   .hero-inner { grid-template-columns: minmax(0, 1fr); }
-  .hero-visual { order: -1; max-width: 340px; aspect-ratio: 1 / 1.12; margin-bottom: var(--sp-3); }
+  .hero-visual { order: -1; max-width: 340px; margin-bottom: var(--sp-3); }
   .hero h1 { max-width: none; }
-  .chip-a, .converter-card { left: 0; }
-  .converter-card { bottom: 0; }
-  .chip-b, .chip-c { right: 0; }
+  /* Nudge the converter card to the right so it hides less of the keypad */
+  .converter-card { left: -8%; }
 }
-/* Phones: compact the hero so it still fits one screen */
+/* Phones: the same illustration as desktop, only smaller. No layout changes
+   inside it - the cards and chips keep their desktop positions and overlap. */
 @media (max-width: 600px) {
-  .hero { padding: 1.15rem; }
-  .hero-visual { max-width: 215px; aspect-ratio: 1 / 1.05; }
-  .hero h1 { font-size: 1.85rem; }
+  .hero { padding: 1rem; }
+  .hero-visual { max-width: min(88%, 268px); margin-bottom: var(--sp-3); }
+  .converter-card { left: -3%; }
+  .hero-eyebrow { display: none; }
+  .hero h1 { font-size: 1.75rem; }
   .hero-lead { font-size: var(--fs-sm); }
   .hero-actions { margin-top: .85rem; gap: .45rem; }
   .hero-actions .btn { padding: .5rem .8rem; font-size: .8rem; }
@@ -586,27 +591,12 @@ table.data-table { width: 100%; border-collapse: collapse; font-size: var(--fs-s
   }
   .hero-stat strong { font-size: 1.05rem; }
   .hero-stat span { font-size: .55rem; letter-spacing: .04em; white-space: nowrap; }
-  /* The floating chips crowd the small illustration, so phones drop them */
-  .float-chip { display: none; }
-  .converter-card { width: 50%; left: -8%; bottom: -6%; }
 }
-@media (max-width: 480px) {
-  .hero-visual { max-width: 200px; }
-  .calc-result { font-size: 1.5rem; }
-  .calc-key { font-size: .72rem; }
-  .converter-card { width: 52%; left: -6%; bottom: -4%; padding: .5rem .55rem .6rem; }
-  .hero-conv-val { font-size: .72rem; }
-}
-/* Short phones: drop the secondary copy so the hero still lands on one screen */
+/* Short phones: same artwork, just a smaller canvas */
 @media (max-width: 600px) and (max-height: 700px) {
-  .hero { padding: 1rem; }
-  .hero-visual { max-width: 145px; margin-bottom: var(--sp-2); }
+  .hero-visual { max-width: min(72%, 198px); }
   .hero-lead { display: none; }
-  .hero-stats { margin-top: .7rem; }
-  .hero-eyebrow { display: none; }
   .hero h1 { font-size: 1.65rem; }
-  /* Too small to read the converter card, and it covers the keypad */
-  .converter-card { display: none; }
 }
 
 /* ---------------- Home page search bar ---------------- */
