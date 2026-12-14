@@ -125,7 +125,7 @@ export default {
   resultLabel: 'HEX value',
   how: `
     <p>All five models describe the same physical colour, so the converter keeps <strong>one</strong>
-    source of truth — 8-bit RGB — and derives every other field from it. Edit any input and it is
+    source of truth – 8-bit RGB – and derives every other field from it. Edit any input and it is
     parsed back into RGB, after which all remaining fields repaint.</p>
     <code class="formula">HEX  ↔ RGB : each pair of hex digits is one 0–255 channel
 HSL  : lightness = (max + min) / 2, saturation scales with distance from 0.5
@@ -207,8 +207,8 @@ CMYK : K = 1 − max(r,g,b), then C = (1 − r − K) / (1 − K)</code>
         <div class="field">
           <label>Contrast (WCAG)</label>
           <div class="stat-grid">
-            <div class="stat"><div class="stat-label">On white</div><div class="stat-value" id="c-white">—</div></div>
-            <div class="stat"><div class="stat-label">On black</div><div class="stat-value" id="c-black">—</div></div>
+            <div class="stat"><div class="stat-label">On white</div><div class="stat-value" id="c-white">–</div></div>
+            <div class="stat"><div class="stat-label">On black</div><div class="stat-value" id="c-black">–</div></div>
           </div>
         </div>
       </div>
