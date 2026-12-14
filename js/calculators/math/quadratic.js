@@ -34,7 +34,7 @@ export default {
 Δ = 0 → one repeated root (it touches the axis at the vertex)
 Δ < 0 → two complex conjugate roots (it never touches the axis)</code>
     <h4>The vertex</h4>
-    <p>The turning point sits at <code>x = −b / 2a</code> — exactly halfway between the roots,
+    <p>The turning point sits at <code>x = −b / 2a</code> – exactly halfway between the roots,
     because the ± in the formula is symmetric about that value. Substituting it back gives the
     minimum (a &gt; 0) or maximum (a &lt; 0) value of the expression.</p>
     <h4>Complex roots</h4>
@@ -85,7 +85,7 @@ export default {
 
       if (s.type === 'complex') {
         const text = `x = ${fmt(s.real, 6)} ± ${fmt(s.imag, 6)}i`;
-        ctx.setResult(text, `Δ = <span class="mono">${fmt(s.discriminant, 8)}</span> — negative, so the roots are a complex conjugate pair`, { copy: text });
+        ctx.setResult(text, `Δ = <span class="mono">${fmt(s.discriminant, 8)}</span> – negative, so the roots are a complex conjugate pair`, { copy: text });
       } else {
         const roots = s.roots.map((r) => fmt(r, 8));
         ctx.setResult(s.type === 'one-real' ? `x = ${roots[0]} (repeated)` : `x₁ = ${roots[0]}, x₂ = ${roots[1]}`,
