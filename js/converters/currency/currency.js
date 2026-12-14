@@ -99,7 +99,7 @@ result        = amount_in_USD × rate(to)</code>
     <h4>Fetching and caching</h4>
     <p>Rates are pulled with <code>fetch</code> inside an <code>async/await</code> function, and the
     response is written to <code>localStorage</code> together with a timestamp. Subsequent visits
-    read the cache for six hours before going back to the network — typing in the amount box never
+    read the cache for six hours before going back to the network – typing in the amount box never
     triggers a request. If every provider is unreachable (offline, blocked, rate-limited) the tool
     falls back to the last cached table and labels the result as stale rather than failing.</p>
     <h4>Accuracy</h4>
@@ -144,7 +144,7 @@ result        = amount_in_USD × rate(to)</code>
     let disposed = false;
 
     const fillSelects = () => {
-      const options = service.codes.map((c) => `<option value="${c}">${c}${NAMES[c] ? ` — ${NAMES[c]}` : ''}</option>`).join('');
+      const options = service.codes.map((c) => `<option value="${c}">${c}${NAMES[c] ? ` – ${NAMES[c]}` : ''}</option>`).join('');
       el('from-cur').innerHTML = options;
       el('to-cur').innerHTML = options;
       el('from-cur').value = storage.get('currency:from', 'USD');
@@ -192,8 +192,8 @@ result        = amount_in_USD × rate(to)</code>
         : `<i class="fa-solid fa-circle-check"></i> Live rates · updated ${service.updatedAt ? fmtRelative(service.updatedAt) : 'now'}`;
       el('rate-note').innerHTML = service.stale
         ? `<div class="alert alert-warn"><i class="fa-solid fa-wifi"></i><div>Could not reach a rate provider, so cached values are being used.
-            Numbers may be out of date — press <strong>Refresh rates</strong> once you are back online.</div></div>`
-        : `<p class="field-hint">Source: ${escapeHTML(service.source || '—')}. Mid-market rates, cached locally for 6 hours.</p>`;
+            Numbers may be out of date – press <strong>Refresh rates</strong> once you are back online.</div></div>`
+        : `<p class="field-hint">Source: ${escapeHTML(service.source || '–')}. Mid-market rates, cached locally for 6 hours.</p>`;
     };
 
     const boot = async (force = false) => {
