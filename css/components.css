@@ -514,7 +514,7 @@ table.data-table { width: 100%; border-collapse: collapse; font-size: var(--fs-s
   position: absolute;
   z-index: 2;
   left: -13%;
-  bottom: -6%;
+  bottom: -1%;
   width: min(52%, 174px);
   padding: 2.7cqw 3.1cqw 2.9cqw;
   border-radius: 3.4cqw;
