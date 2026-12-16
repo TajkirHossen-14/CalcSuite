@@ -343,6 +343,8 @@ code, kbd, samp, .mono { font-family: var(--font-mono); font-size: .92em; }
   }
   .search-wrap .search-input,
   .search-wrap .search-input:focus { width: 100%; }
+  /* The wrap has bottom padding for its divider, so centre the icon on the input */
+  .search-wrap .search-icon { top: calc(50% - .3rem); }
   .search-kbd { display: none; }
   .search-dropdown { width: 100%; left: 0; right: 0; }
 
