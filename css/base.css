@@ -220,7 +220,6 @@ code, kbd, samp, .mono { font-family: var(--font-mono); font-size: .92em; }
 .header-inner .nav-toggle { display: none; }
 /* Icon buttons grow a text label only inside the mobile drawer */
 .action-label { display: none; }
-#github-link:hover { color: var(--primary); }
 
 .route-progress {
   height: 2px;
@@ -350,8 +349,9 @@ code, kbd, samp, .mono { font-family: var(--font-mono); font-size: .92em; }
 
   .header-actions .action-btn {
     display: flex;
+    flex-direction: row-reverse;   /* label at the left, icon at the right */
     width: 100%;
-    justify-content: flex-start;
+    justify-content: space-between;
     align-items: center;
     gap: .7rem;
     height: auto;
@@ -364,7 +364,8 @@ code, kbd, samp, .mono { font-family: var(--font-mono); font-size: .92em; }
     font-weight: 500;
   }
   .header-actions .action-btn:hover { background: var(--surface-2); color: var(--text); }
-  .header-actions .action-btn i { width: 1.15rem; text-align: center; flex-shrink: 0; }
+  .header-actions .action-btn i,
+  .header-actions .action-btn svg { width: 1.15rem; height: 1.15rem; text-align: center; flex-shrink: 0; }
   .action-label { display: inline; }
 
   .footer-inner { grid-template-columns: 1fr; }
