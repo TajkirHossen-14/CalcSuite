@@ -560,7 +560,8 @@ table.data-table { width: 100%; border-collapse: collapse; font-size: var(--fs-s
 
 @media (max-width: 900px) {
   .hero-inner { grid-template-columns: minmax(0, 1fr); }
-  .hero-visual { order: -1; max-width: 340px; margin-bottom: var(--sp-3); }
+  /* Stacked layout: sit the illustration a little lower than on desktop */
+  .hero-visual { order: -1; max-width: 340px; margin-bottom: var(--sp-3); transform: none; }
   .hero h1 { max-width: none; }
   /* Nudge the converter card to the right so it hides less of the keypad */
   .converter-card { left: -8%; }
