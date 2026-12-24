@@ -315,12 +315,12 @@ code, kbd, samp, .mono { font-family: var(--font-mono); font-size: .92em; }
 
   .main-nav { flex-direction: column; gap: .15rem; margin-left: 0; }
   .main-nav a {
-    display: flex; align-items: center; gap: .7rem;
-    padding: .7rem .8rem;
+    display: flex; align-items: center; gap: .6rem;
+    padding: .55rem .7rem;
     border-radius: var(--r-sm);
-    font-size: var(--fs-md);
+    font-size: .95rem;
   }
-  .nav-icon { display: inline-block; width: 1.15rem; text-align: center; color: var(--text-faint); }
+  .nav-icon { display: inline-block; width: 1rem; text-align: center; color: var(--text-faint); }
   .main-nav a.is-active .nav-icon { color: var(--primary); }
 
   /* Search, theme and GitHub become full-width menu rows */
@@ -353,19 +353,19 @@ code, kbd, samp, .mono { font-family: var(--font-mono); font-size: .92em; }
     width: 100%;
     justify-content: space-between;
     align-items: center;
-    gap: .7rem;
+    gap: .6rem;
     height: auto;
-    padding: .7rem .8rem;
+    padding: .55rem .7rem;
     border: 0;
     background: transparent;
     border-radius: var(--r-sm);
     color: var(--text-muted);
-    font-size: var(--fs-md);
+    font-size: .95rem;
     font-weight: 500;
   }
   .header-actions .action-btn:hover { background: var(--surface-2); color: var(--text); }
   .header-actions .action-btn i,
-  .header-actions .action-btn svg { width: 1.15rem; height: 1.15rem; text-align: center; flex-shrink: 0; }
+  .header-actions .action-btn svg { width: 1rem; height: 1rem; text-align: center; flex-shrink: 0; }
   .action-label { display: inline; }
 
   .footer-inner { grid-template-columns: 1fr; }
