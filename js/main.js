@@ -143,6 +143,13 @@ on(navToggle, 'click', () => setDrawer(!navPanel.classList.contains('is-open')))
 /* Any link inside the drawer dismisses it — including the GitHub link. */
 on(navPanel, 'click', 'a', closeDrawer);
 
+/* Tapping the brand on the home page scrolls back to the top. */
+on(qs('.brand'), 'click', (event) => {
+  if (Router.path() !== '/') return;
+  event.preventDefault();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
 /* Tapping outside the open drawer closes it. */
 on(document, 'click', (event) => {
   if (!navPanel.classList.contains('is-open')) return;
